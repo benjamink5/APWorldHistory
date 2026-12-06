@@ -38,6 +38,7 @@ Do not edit any other file.
 
 > Source: Summary of AP_WH_<X.Y>_Notes_EN.md (College Board CED · textbook incorporated, Topic <X.Y> reading)
 > 출처: AP_WH_<X.Y>_Notes_KR.md 요약 (College Board CED 기준 · 교재 반영, 교재 Topic <X.Y>)
+   (notes still at the CED-draft stage: `(College Board CED · textbook not yet incorporated)` / `(CED 기준 · 교재 반영 전)`)
 
 **Unit <N>: <unit title>**   (copy the Unit line from the notes)
 
