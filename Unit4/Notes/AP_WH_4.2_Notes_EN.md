@@ -36,8 +36,9 @@ During the 15th through 17th centuries, European monarchs centrally sponsored tr
 1. **Transatlantic Voyages**:
    - **Christopher Columbus (1492)**: Sponsored by Queen Isabella and King Ferdinand of Spain; crossed the Atlantic seeking a western route to Asia, inadvertently initiating sustained European contact with the Americas.
    - **Ferdinand Magellan (1519–1522)**: Spanish-sponsored expedition that achieved the first global circumnavigation, proving the world was interconnected by sea, though Magellan was killed in the Philippines (1521).
+   - **Impact of Spanish Voyages**: Spanish sponsorship of the voyages of Columbus and subsequent voyages across the Atlantic and Pacific dramatically increased European interest in transoceanic travel and trade. (CED addition)
 2. **Spanish Colonization of the Philippines**:
-   - Spain annexed the Philippine archipelago in 1521 and founded **Manila** (1571) as a bustling Pacific commercial hub.
+   - Magellan's expedition reached the Philippines in 1521, but Spanish colonization began only in 1565 (Legazpi); Spain founded **Manila** (1571) as a bustling Pacific commercial hub.
    - Manila became the terminus of the **Manila Galleons**, which traded Mexican silver for Chinese luxury goods (porcelain, silk). Missionaries converted the majority of Filipinos to Roman Catholicism.
 
 ### D. Northern European Exploration (England, France, and the Netherlands)

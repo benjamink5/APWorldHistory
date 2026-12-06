@@ -13,6 +13,7 @@
 - Factory cotton manufacturing replaced Britain's cottage industry, and cheap British cotton replaced Indian and Middle Eastern goods on the world market.
 - Industrialization spread from Britain to Belgium, then France and Germany, and later the U.S., Russia, and Japan — countries with capital, natural resources, and water transportation.
 - Middle Eastern and Asian regions kept manufacturing, but their share of global manufacturing fell.
+- Steam-powered factory production grew rapidly in European countries and the U.S., raising those regions' share of global manufacturing during the first Industrial Revolution. *(CED addition)*
 - British colonial policy actively weakened Indian shipbuilding, mining, metalworking, and textiles; Egypt lost its textile markets to European competition.
 
 ## 1. France and Germany
@@ -49,6 +50,7 @@ flowchart LR
 ## 4. Shifts in Manufacturing: India
 
 - Shipbuilding: revived in India in the late 1600s thanks to alliances with Western countries, but declined under British mismanagement; Britain made East India Company ships the Indian Navy (1830), then disbanded it by 1863 when the Royal Navy took full control of the Indian Ocean.
+- Southeast Asia: the CED also names shipbuilding in Southeast Asia; local shipyards lost ground as European ships, and later steamships, carried more of the region's trade. *(CED addition)*
 - Company rule (British East India Company, 1757–1858): steep British tariffs weakened Indian mining and metalworking.
 - After the Rebellion of 1857, Britain closed mines it believed supplied lead for ammunition; the Arms Act of 1878 restricted minerals and firearms production, and mining in Rajasthan died out.
 - Mining and metalworking stayed almost nonexistent into the 1900s; crude, labor-intensive methods created the false impression that India's minerals were inaccessible.

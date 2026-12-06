@@ -28,6 +28,8 @@ flowchart LR
 - Europeans set up **trading posts** on the coast with the permission of local rulers. They did **not conquer** inland Africa.
 - Coastal states sold **captives** to Europeans for guns and gunpowder. **Dahomey** and **Asante** grew strong by raiding inland neighbors for more captives to sell.
 - The Kingdom of **Kongo** and the Kingdom of **Benin** traded with the Portuguese and met Catholic missionaries. Benin artists showed European soldiers in their famous **bronze** sculptures.
+- Older kinds of **slavery inside Africa** went on too. Enslaved people were taken into households, and some were sold to the Mediterranean and Indian Ocean regions.
+- In the **Indian Ocean**, the old trade networks kept going strong after the Portuguese, Spanish, and Dutch arrived. **Asian merchants**, such as Gujaratis and Omanis, still carried much of the trade between Asian ports.
 
 ### 2. Japan and China Limit Trade (LO-E)
 
@@ -44,6 +46,7 @@ flowchart LR
 ### 4. Forced Labor in the Americas (LO-F, LO-G)
 
 - **Chattel slavery:** people were owned as **property** for life, and their children were enslaved too. It was the main system on **plantations** (big farms for crops like sugar) in the Caribbean and Brazil.
+- As plantations grew, they needed more and more enslaved workers. This changed the **population, society, and culture** of the Americas.
 - **Indentured servitude:** a worker agreed to work **4–7 years** in return for the trip to the Americas, then went free. It was common in British North America.
 - **Encomienda:** the Spanish crown let conquistadors force native people to **work and pay tribute**, if they taught them Christianity. Later, **haciendas** (large estates) held native farmers through **debt**.
 - **Mita:** Spain turned an old **Inca labor draft** into forced work in the deadly **Potosí** silver mines.

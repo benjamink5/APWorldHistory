@@ -16,6 +16,7 @@ The period from 1450 to 1750 marked the definitive transition to a connected glo
 1. **Technological Synthesis & Oceanic Integration**:
    - Navigation relied on borrowed and refined cross-cultural tools: **astronomical charts**, **astrolabes**, **magnetic compasses**, and **lateen sails**.
    - Specialized ship designs enabled specialized oceanic roles: Portuguese **caravels** and **carracks** for exploration and armed defense; Dutch **fluyts** for maximized, low-cost commercial shipping.
+   - Europeans also gained an improved understanding of regional wind and current patterns, such as the Atlantic trade winds and the Portuguese *volta do mar* (a wide loop out into the Atlantic to catch favorable winds). Together with new tools and ship designs, this made transoceanic travel and trade possible. (CED addition)
 2. **Shift from Mercantilism toward Commercial Capitalism**:
    - Monarchy-directed mercantilist policies (aimed at hoarding bullion through protectionist tariffs and royal monopolies) gradually yielded to private **commercial capitalism**.
    - **Joint-stock chartered companies** (EIC, VOC) mobilized private investment through public equity and limited liability, eclipsing state-run treasuries in efficiency.
@@ -28,6 +29,7 @@ The period from 1450 to 1750 marked the definitive transition to a connected glo
 1. **Changes**:
    - European merchants established themselves as dominant oceanic carriers, extracting profits by moving commodities between continents and disrupting Arab, Indian, and Swahili maritime monopolies.
    - Formation of the **Atlantic System**: A triangular web coordinating European capital/firearms, African forced labor, and American raw commodities.
+   - Economic disputes led to rivalries and conflict between states: for example, England and the Dutch Republic fought the Anglo-Dutch Wars in the 1600s largely over trade and shipping. (CED addition)
 2. **Continuities**:
    - Despite European armed merchant presence, **intra-Asian and regional overland trade flourished**: Indian cotton, Chinese silk/porcelain, and Middle Eastern rugs continued to dominate domestic consumption across Afro-Eurasia.
    - European merchants often operated as regional middlemen (*peddlers/carriers*) within established Asian trade routes, subject to the customs laws of powerful land-based empires.
@@ -38,6 +40,8 @@ The period from 1450 to 1750 marked the definitive transition to a connected glo
 2. **Radical Changes in Labor**:
    - Scale and brutality of labor intensified to service global capitalist markets.
    - Proliferation of American coerced labor systems: **chattel slavery** (hereditary property), European **indentured servitude**, Spanish **encomienda**, private debt peonage in **haciendas**, and the adapted Incan **mita** in silver mines.
+   - Although the world's productive systems continued to be heavily centered on agriculture, the systems and locations of manufacturing changed: in Western Europe, merchants increasingly paid rural households to spin and weave textiles at home (the putting-out system), while Indian cotton and Chinese silk and porcelain were produced in growing quantities for global markets. (CED addition)
+   - Environmental processes changed as well: forests were cleared for plantations, sugar monoculture exhausted soils, and imported livestock overgrazed American lands. (CED addition)
 3. **New Social Hierarchies**:
    - In the Americas, social status was reorganized around racial purity and skin color, institutionalized in the **Casta system** (Peninsulares -> Criollos -> Mestizos -> Mulattoes -> Indigenous & Enslaved Africans).
    - In Europe, mercantile wealth empowered a rising **bourgeois middle class**, funding public arts (e.g., Rembrandt and Dutch Golden Age masters) and setting the stage for political revolutions after 1750.

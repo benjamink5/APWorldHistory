@@ -47,6 +47,7 @@ flowchart LR
 - In the 1700s, **Egypt** sold carpets, silks, and other textiles to Europe.
 - By the mid-1800s, huge European textile output took Egypt's **export market** and much of its **home market**.
 - Asia and the Middle East **kept manufacturing**, but their **share** of world manufacturing **fell**, while Europe's and the U.S.'s share rose.
+- **Steam-powered** factories drove Europe's and the U.S.'s rise. **Shipbuilding in Southeast Asia** also lost ground as European ships, and later steamships, carried more of the region's trade.
 
 ## Must-Know Terms & People
 

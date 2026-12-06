@@ -8,7 +8,7 @@
 ### 제국별 존속 기간
 ```mermaid
 gantt
-    title 1450–1750 주요 육상 제국 (교재 기준 연도)
+    title 1450–1750 주요 육상 제국 (교재 기준 연도, 사파비 종료는 많은 자료 기준)
     dateFormat YYYY
     axisFormat %Y
     section 동아시아
@@ -16,7 +16,7 @@ gantt
     Qing Dynasty          :1644, 1911
     section 이슬람 화약제국
     Ottoman Empire        :1300, 1918
-    Safavid Empire        :1501, 1760
+    Safavid Empire        :1501, 1736
     Mughal Empire         :1526, 1857
     section 유럽·러시아
     Ivan IV 재위          :1547, 1584
@@ -40,7 +40,7 @@ timeline
     1644 : 만주족, 청 건국
     1683 : 2차 빈 포위 실패 (오스만 쇠퇴 전환점)
     1722 : 아프간 반란 (사파비 붕괴)
-    1760 : Zand 왕조가 사파비 대체
+    1736 : 나디르 샤 (Nader Shah), 마지막 사파비 통치자 폐위 (아프샤르 왕조)
     1793 : 건륭제, 영국 교역 확대 요청 거절
     1796–1804 : 백련교의 난
 ```
@@ -179,10 +179,15 @@ flowchart LR
         MU["🐘 Mughal<br/>수도 Delhi<br/>힌두 다수 사회"]
     end
     O <-->|"수니 vs 시아 충돌<br/>Chaldiran 1514"| S
-    S <--> MU
+    S <-->|"칸다하르 경쟁"| MU
     T["Tamerlane · Samarkand"] -.->|후손 Babur| MU
     T -.->|ghazi ideal| O
 ```
+
+### 국가 간 경쟁 (State Rivalries)
+- **사파비–무굴 분쟁** (Safavid–Mughal conflict): 사파비와 무굴은 국경 도시 **칸다하르** (Kandahar, 오늘날 아프가니스탄)를 두고 경쟁했고, 이 도시는 두 제국 사이에서 여러 차례 주인이 바뀌었다 (CED 추가)
+- **송가이 제국과 모로코의 분쟁** (Songhai Empire's conflict with Morocco): 화약 무기를 갖춘 모로코 사디 왕조 (Saadian) 군대가 1591년 **톤디비 전투** (Battle of Tondibi)에서 송가이를 꺾었다 (CED 추가)
+- 오스만–사파비의 수니·시아 경쟁처럼, 이 사례들은 정치적·종교적 분쟁이 국가 간의 경쟁과 충돌로 이어졌음을 보여 준다 (CED 추가)
 
 ### 세 제국 비교
 ```mermaid
@@ -221,7 +226,7 @@ mindmap
 
 ---
 
-## 🕌 The Safavids (1501–1760s)
+## 🕌 The Safavids (1501–1736)
 - **Sufism의 Safavid 교단**에서 시작 (북부 아제르바이잔)
 - **Ismail**: 페르시아를 정복하고 1501년 **shah**를 선언
 - 약점: 해군이 없었음 + 강력한 오스만과 맞닿아 있었음
@@ -258,9 +263,11 @@ flowchart TD
 
 | 제국 | 쇠퇴 요인 |
 |---|---|
-| **Ottoman** | 1571년 **Lepanto 해전** 패배(스페인·베네치아 연합). 약한 술탄들과 **harem politics**. **1683년 빈 포위 실패**가 전환점. 1821년 그리스 독립 → **"Sick Man of Europe"** |
-| **Safavid** | Abbas 이후 통치자들의 사치와 무거운 세금. **1722년 아프간 반란**으로 Mahmud가 샤를 자칭. 오스만·러시아가 영토를 빼앗음. 1760년 **Zand Dynasty**로 교체 |
+| **Ottoman** | 1571년 **Lepanto 해전** 패배(스페인·베네치아가 이끈 신성 동맹 (Holy League) 함대). 다만 오스만은 약 1년 만에 함대를 다시 세웠다. 약한 술탄들과 **harem politics**. **1683년 빈 포위 실패**가 전환점. 1821년 그리스 독립 → **"Sick Man of Europe"** |
+| **Safavid** | Abbas 이후 통치자들의 사치와 무거운 세금. **1722년 아프간 반란**으로 Mahmud가 샤를 자칭. 오스만·러시아가 영토를 빼앗음. **1736년** 나디르 샤 (Nader Shah)가 마지막 사파비 통치자를 폐위하고 **아프샤르 왕조** (Afsharid dynasty)를 세웠다 |
 | **Mughal** | **Aurangzeb (r. 1658–1707)**: 남쪽 확장으로 재정 고갈. 시크교도·힌두교도 등 소수 종교를 탄압해 반란이 일어남. 그가 죽은 뒤 영국·프랑스가 영향력을 넓혔고, 19세기 영국이 지배 |
+
+> ⚠️ 교재는 사파비 제국이 1760년 잔드 왕조 (Zand dynasty)로 바뀌며 끝났다고 쓴다. 많은 설명에서는 1736년 나디르 샤 (Nader Shah)가 마지막 사파비 통치자를 폐위했을 때 사파비 통치가 끝났고, 잔드 왕조는 그 뒤(c. 1751년부터)에 나타났다고 본다. 선생님이 어떻게 가르치는지 확인이 필요하다.
 
 ```mermaid
 flowchart TD
@@ -268,8 +275,8 @@ flowchart TD
     ROOT --> O["Ottoman"]
     ROOT --> S["Safavid"]
     ROOT --> M["Mughal"]
-    O --> O1["1571 Lepanto 패배"] --> O2["약한 술탄·harem politics"] --> O3["1683 빈 포위 실패"] --> O4["1821 그리스 독립<br/>Sick Man of Europe"]
-    S --> S1["사치·과세"] --> S2["1722 아프간 반란"] --> S3["오스만·러시아 영토 잠식"] --> S4["1760 Zand 왕조"]
+    O --> O1["1571 Lepanto 패배<br/>약 1년 만에 함대 재건"] --> O2["약한 술탄·harem politics"] --> O3["1683 빈 포위 실패"] --> O4["1821 그리스 독립<br/>Sick Man of Europe"]
+    S --> S1["사치·과세"] --> S2["1722 아프간 반란"] --> S3["오스만·러시아 영토 잠식"] --> S4["1736 나디르 샤<br/>아프샤르 왕조"]
     M --> M1["Aurangzeb 남방 원정"] --> M2["종교 탄압 → 반란"] --> M3["영국·프랑스 진출"] --> M4["19세기 영국 지배"]
 ```
 

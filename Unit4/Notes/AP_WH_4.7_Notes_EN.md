@@ -6,7 +6,7 @@
 ---
 
 ## 1. Big Picture Summary
-Between 1450 and 1750, the consolidation of gunpowder states, maritime empires, and transoceanic demographic movements profoundly reshaped social hierarchies across the globe. Some states accommodated ethnic and religious diversity to utilize specialized economic talents (e.g., Ottoman welcoming of Sephardic Jews and Mughal religious syncretism under Akbar), while others enforced aggressive religious or ethnic subjugation (e.g., the expulsion of Jews and Muslims from Spain, Manchu enforcement of the queue in Qing China, and Russian subjection of boyars and serfs). In the Americas, the convergence of European settlers, enslaved Africans, and surviving indigenous populations gave rise to a rigid, race- and ancestry-based social hierarchy known as the **Casta system**.
+Between 1450 and 1750, the consolidation of gunpowder states, maritime empires, and transoceanic demographic movements profoundly reshaped social hierarchies across the globe. Some states accommodated ethnic and religious diversity to utilize specialized economic talents (e.g., Ottoman welcoming of Sephardic Jews and Mughal religious syncretism under Akbar), while others enforced aggressive religious or ethnic subjugation (e.g., Spain's expulsion of its Jews in 1492, its convert-or-leave order for Muslims in 1502, and its expulsion of the Moriscos in 1609–1614, Manchu enforcement of the queue in Qing China, and Russian subjection of boyars and serfs). In the Americas, the convergence of European settlers, enslaved Africans, and surviving indigenous populations gave rise to a rigid, race- and ancestry-based social hierarchy known as the **Casta system**.
 
 ---
 
@@ -16,8 +16,9 @@ Between 1450 and 1750, the consolidation of gunpowder states, maritime empires, 
 1. **The Ottoman Empire**:
    - **Internal Power Dynamics**: Tension between the warrior aristocracy, Islamic legal scholars (**ulama**), and the elite military slave corps (**Janissaries**), who frequently staged coups against weak sultans.
    - **Imperial Administration**: Capable grand **viziers** often held operational power; sultans granted land and tax revenues through the **timar system** to maintain elite military loyalty.
-   - **Religious Minorities**: In contrast to Western Europe (which expelled Jews from England in 1290, France in 1394, and Spain in 1492), Sultan **Mehmed II** welcomed exiled Sephardic Jews to Istanbul. Jewish scholars and physicians served as court advisors and introduced the printing press. While protected under the *dhimmi* status, minorities faced inequalities: they paid the **jizya** tax, were confined to specific urban quarters, and could not hold top imperial offices.
+   - **Religious Minorities**: In contrast to Western Europe (which expelled Jews from England in 1290, France in 1394, and Spain in 1492), Sultan **Bayezid II** welcomed exiled Sephardic Jews to Istanbul (the textbook names Mehmed II, but he died in 1481). Jewish scholars and physicians served as court advisors and introduced the printing press. While protected under the *dhimmi* status, minorities faced inequalities: they paid the **jizya** tax, were confined to specific urban quarters, and could not hold top imperial offices.
    - **Women and "Harem Politics"**: Elite concubines and wives wielded substantial behind-the-scenes political power. **Roxelana** (Hurrem Sultan), an enslaved Ukrainian captive who entered Sultan Suleiman the Magnificent's harem, married the sultan, sponsored major civic public works, and maneuvered her son onto the throne, ushering in the era known as the "Sultanate of Women."
+   - **Women of Different Classes**: Women's status varied by class. Elite women of the imperial harem could wield political power, while most ordinary women worked in households, fields, and markets, and enslaved women held the lowest status. Under Islamic law, Muslim women could own and inherit property and bring cases to court. (CED addition)
    - **Slaves & Barbary Pirates**: Ottoman galley fleets and Mediterranean markets relied on impressed captives seized by Barbary pirates along the North African coast.
 2. **The Mughal Empire**:
    - Ruled by a Muslim minority over a Hindu majority.
@@ -41,6 +42,7 @@ Between 1450 and 1750, the consolidation of gunpowder states, maritime empires, 
 2. **Jewish Minorities in Europe**:
    - After the 1492 expulsion from Spain, **Sephardic Jews** dispersed across North Africa, the Ottoman Empire, and the Netherlands. Central and Eastern European Jews became known as **Ashkenazi Jews**.
    - The Enlightenment and Scientific Revolution gradually reduced anti-Semitic prejudices; Jewish merchants became vital to Dutch and English commerce and banking.
+   - **Portugal**: Portugal ordered the expulsion of its Jews in 1496–97, though many were forcibly baptized instead of being allowed to leave. (CED addition)
 
 ### D. Tsarist Russia: Boyars and Serfdom
 1. **The Boyar Class**:
@@ -94,7 +96,7 @@ flowchart LR
     end
 
     subgraph Coercive_Subjugation["Subjugation / Discrimination"]
-        SPA[Spain: Expelled Jews & Muslims in 1492, Casta system]
+        SPA[Spain: Expelled Jews 1492, forced Muslims to convert or leave 1502, Casta system]
         QIN[Qing China: Enforced Queue hair braid on Han, massacres]
         RUS[Tsarist Russia: Crushed Boyars, legally chained Serfs 1649]
     end
@@ -106,10 +108,10 @@ flowchart LR
 
 | State / Empire | Group | Policy / Social Position | Motivation / Political Logic |
 | :--- | :--- | :--- | :--- |
-| **Ottoman Empire** | Sephardic Jews | Welcomed by Mehmed II; paid jizya; lived in designated quarters | Utilized medical, financial, and diplomatic expertise |
+| **Ottoman Empire** | Sephardic Jews | Welcomed by Bayezid II; paid jizya; lived in designated quarters | Utilized medical, financial, and diplomatic expertise |
 | **Mughal Empire** | Hindu Majority | Akbar repealed jizya, intermarried, built temples | Preserved stability in a fractured, Hindu-majority empire |
 | **Qing China** | Han Majority | Maintained civil service exams; enforced Manchu queue under penalty of death | Demonstrated political submission to Manchu ruling minority |
-| **Spanish Empire** | Jews & Muslims | Expelled in 1492 (*Reconquista*); pursued by Inquisition | Enforced Catholic religious uniformity under royal absolutism |
+| **Spanish Empire** | Jews & Muslims | Jews expelled in 1492 after the fall of Granada (Alhambra Decree); Castile's Muslims forced to convert or leave (1502); Moriscos expelled 1609–1614; converts pursued by Inquisition | Enforced Catholic religious uniformity under royal absolutism |
 | **Spanish Americas** | Mestizos / Mulattoes | Classified under legal Casta system; restricted from high office | Preserved socio-economic dominance of pure European blood (*limpieza de sangre*) |
 | **Tsarist Russia** | Serfs | Bound to land (1649); bought/sold; lacked legal protection | Secured political loyalty of boyar nobility to tsarist autocracy |
 

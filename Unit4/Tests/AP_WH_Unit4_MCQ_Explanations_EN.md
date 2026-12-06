@@ -159,7 +159,7 @@
 
 - **(A)** Iberian exploration was financed chiefly by private joint-stock companies — Joint-stock companies were a 17th-century English and Dutch feature; Spain and Portugal relied on direct royal investment.
 - **(B)** European monarchs supported exploration mainly to establish religious toleration — The Spanish crown pursued Catholic expansion and religious uniformity (e.g., the 1492 expulsion of Jews), not toleration.
-- **(C)** The papacy directly funded and commanded most Atlantic expeditions — The papacy mediated (e.g., the Treaty of Tordesillas), but monarchs financed and directed the voyages.
+- **(C)** The papacy directly funded and commanded most Atlantic expeditions — The pope drew a dividing line in 1493 (which Spain and Portugal moved westward in their own Treaty of Tordesillas), but monarchs financed and directed the voyages.
 
 ---
 
@@ -379,7 +379,7 @@
 
 **Correct answer:** (B) limit destabilizing foreign influence while keeping a tightly controlled channel of trade
 
-**Explanation:** The Japanese government viewed the spread of Christianity as a threat to social order and political authority, banning Christian worship in 1587 and expelling foreigners and banning travel abroad in the 1630s. However, Dutch merchants at Deshima in Nagasaki and Chinese trade were permitted. 'Complete isolation' is the most common trap. Note: the 1587 ban was issued by Toyotomi Hideyoshi, before the Tokugawa shogunate was established (1603).
+**Explanation:** The Japanese government viewed the spread of Christianity as a threat to social order and political authority, banning Christian worship in 1587 and expelling foreigners and banning travel abroad in the 1630s. However, Dutch merchants at Deshima in Nagasaki and Chinese trade were permitted. 'Complete isolation' is the most common trap. Note: the 1587 ban was issued by Toyotomi Hideyoshi, before the Tokugawa shogunate was established (1603); the Tokugawa banned Christianity in 1614. The Dutch arrived around 1600 (trading post at Hirado, 1609), not in the mid-16th century.
 
 **CED connection:** Tokugawa 'Closed Country' (Sakoku) policies restricted Christianity and foreigners but preserved limited Dutch and Chinese trade.
 
@@ -901,7 +901,7 @@
 |:-:|:--|:--|
 | Q10 | Philippines annexed in 1521 | 1521 = Magellan's arrival and claim; colonization began in 1565 |
 | Q30 | Battle in 1590 | Battle of Tondibi is dated 1591 |
-| Q21 | Christianity banned in 1587 by the 'Japanese government' | Ban issued by Toyotomi Hideyoshi, before the Tokugawa shogunate (1603) |
+| Q21 | Christianity banned in 1587 by the 'Japanese government'; Dutch in Japan in the mid-16th century | Ban issued by Toyotomi Hideyoshi, before the Tokugawa shogunate (1603); the Dutch arrived around 1600 |
 | Q37 | 1774 | Began 1773, suppressed 1775 |
 | Q42 | Mehmed II welcomed the Jews in 1492 | Mehmed II died in 1481; the sultan in 1492 was Bayezid II |
 | Q17 | Yams and manioc came from Brazil | Yams are native to Africa; American crops were manioc, maize, peanuts |

@@ -48,6 +48,7 @@ flowchart LR
 - **Ottoman millet system:** Christian and Jewish communities ran their own religious and legal affairs and paid the **jizya** (a tax on non-Muslims).
 - **Safavid:** pushed **Shi'a conversion** across Persia, a stricter policy.
 - **Mughal:** policy changed with each ruler. **Akbar** was tolerant, while **Aurangzeb** was strict and restored the jizya.
+- Contact between faiths also made **syncretic** (blended) beliefs: **Sikhism** mixed Hinduism and Islam, and Akbar promoted **Din-i Ilahi** at his court.
 
 ### 5. Difference: Outsider Rulers and the Majority (LO-D)
 
@@ -59,6 +60,7 @@ flowchart LR
 
 - **Russia** **westernized** (copied Western ways) under **Peter the Great** and grew stronger.
 - **Land-based empires** got power from armies, land taxes, and control of territory. **Maritime empires** (Unit 4: Portugal, Spain, Britain) got power from navies and overseas trade.
+- **Transoceanic voyages** linked the Eastern and Western Hemispheres and changed trade. The new maritime empires grew from that ocean trade, while land-based empires relied on land, taxes, and armies.
 
 ## Must-Know Terms & People
 

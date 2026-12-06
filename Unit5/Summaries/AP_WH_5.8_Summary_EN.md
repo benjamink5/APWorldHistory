@@ -30,12 +30,14 @@ flowchart LR
 - The **Sadler Report**, a study made for the British Parliament, showed these conditions and built support for reform.
 - A **labor union** is a group of workers that bargains with employers and puts the agreements into contracts.
 - Unions fought for, and over time won, **minimum wage** laws, limits on hours, overtime pay, and the five-day work week.
+- Workers also formed **political parties**, such as Britain's **Labour Party** (1900) and Germany's **Social Democratic Party** (SPD).
 
 ### 2. Reform in Britain: Votes and Children
 - The **reform bills** of 1832, 1867, and 1884 lowered the property rules for voting, so more men could vote, and cities got more seats in Parliament.
 - All men got the vote in **1918**. British women won **equal suffrage** (voting rights) in 1928.
 - The **Factory Act** (1833) and the Ten Hours Act (1847) limited work by children and women.
 - Laws also kept children under 10 out of coal mines and made **school** mandatory for children aged 5 to 10. Children's role in city life changed for good.
+- Reformers also pushed for **urban reforms**, such as police and fire departments and public health laws (see 5.9).
 
 ### 3. New Ideas: Fix Capitalism or Replace It?
 - **John Stuart Mill** said laissez-faire (hands-off) capitalism was inhumane. He supported legal unions, limits on child labor, and safe factories.

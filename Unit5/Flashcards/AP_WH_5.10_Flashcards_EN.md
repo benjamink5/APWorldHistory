@@ -58,7 +58,7 @@ pie showData title Card Mix (20)
 - [ ] **6. What social reforms did Bismarck create, and why?**
   <details><summary>▶ Answer</summary>
 
-  Accident insurance, unemployment insurance, and old-age pensions — the most comprehensive worker protections — to prevent socialists from demanding stronger action.
+  Sickness insurance (1883), accident insurance (1884), and old-age and disability insurance (1889) — the most comprehensive worker protections — to prevent socialists from demanding stronger action. The textbook says they included unemployment insurance; many accounts say Germany added it only in 1927.
 
   </details>
 

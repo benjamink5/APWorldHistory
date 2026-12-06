@@ -91,8 +91,8 @@ Answer: Revolutions in the Atlantic world were connected by both ideas and econo
 Why: French aid to the Americans deepened the debt that forced the king to call the Estates-General, linking the two revolutions. The passage directly contradicts the idea that France was financially strong.
 
 **Question 14: (B) — Toussaint L'Ouverture's Constitution**  
-Answer: overturned a slave-based social order and redistributed plantation land.  
-Why: Both revolutions drew on Enlightenment ideas and fought a European power, so those options do not show a difference. Only Haiti abolished slavery and broke up plantations, transforming the social order.
+Answer: overturned a slave-based social order and made formerly enslaved people citizens.  
+Why: Both revolutions drew on Enlightenment ideas and fought a European power, so those options do not show a difference. Only Haiti abolished slavery and made the formerly enslaved citizens, transforming the social order.
 
 **Question 15: (D) — Creole Fear of the Masses**  
 Answer: Independence movements kept existing social hierarchies largely in place.  

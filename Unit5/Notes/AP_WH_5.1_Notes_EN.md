@@ -71,7 +71,7 @@ timeline
 - Utopian socialists built ideal communities: Henri de Saint-Simon (scientists, engineers, and businesses running efficient workplaces; public works; proposed the Suez Canal, opened 1869).
 - Charles Fourier identified 810 passions that could make work enjoyable; he favored harmonious community living instead of Marx's class struggle.
 - Robert Owen founded intentional communities at New Lanark (Scotland) and New Harmony (Indiana): education for child workers, communal property, community rules (see also 5.8).
-- Fabian Society (England, later 1800s): gradual socialism through Parliament; members included H. G. Wells, Virginia Woolf, and George Bernard Shaw.
+- Fabian Society (England, later 1800s): gradual socialism through Parliament; members included H. G. Wells, Leonard Woolf, and George Bernard Shaw.
 - Classical liberalism: natural rights, constitutional government, laissez-faire, and less spending on armies and established churches; backed Britain's Reform Bills of 1832, 1867, and 1884, which widened male suffrage (see also 5.8).
 
 ## 6. Feminism
@@ -148,7 +148,7 @@ flowchart LR
 | Conservatism | Traditional institutions; experience over theory | European ruling class |
 | Classical liberalism | Natural rights, constitutions, laissez-faire | Reform Bills 1832, 1867, 1884 |
 | Utopian socialism | Ideal cooperative communities | Saint-Simon, Fourier, Owen |
-| Gradual (Fabian) socialism | Reform through Parliament | Fabian Society: Wells, Woolf, Shaw |
+| Gradual (Fabian) socialism | Reform through Parliament | Fabian Society: Wells, Leonard Woolf, Shaw |
 | Feminism | Equal rights and education for women | de Gouges, Wollstonecraft, Seneca Falls |
 | Abolitionism | End the slave trade and slavery | Bans of 1803, 1807, 1808; Brazil 1888 |
 | Nationalism | Each culture should have its own nation-state | Threat to multiethnic empires |
@@ -219,5 +219,6 @@ mindmap
 - Montesquieu's title appears both as The Spirit of Laws (textbook) and The Spirit of the Laws; both are accepted translations.
 - Locke's rights: the textbook says "life, liberty, and the pursuit of property"; most sources say "life, liberty, and property." "Pursuit of happiness" is the Declaration of Independence's wording.
 - 1928 women's suffrage: the textbook does not name the country; 1928 is the date for Britain.
+- Fabians: the textbook names Virginia Woolf as a prominent Fabian; the Fabian was her husband, Leonard Woolf, not Virginia.
 - 1574 serfdom: the textbook says Elizabeth I "abolished" serfdom; standard references describe an order freeing serfs on royal lands rather than a full abolition.
 - Topic placement: the textbook covers Owen and the Reform Bills here and in 5.8, and Zionism only here (it was removed from 5.2); 5.8 cross-references this topic.

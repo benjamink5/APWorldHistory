@@ -48,6 +48,7 @@ Rulers built officials and soldiers whose **loyalty belonged to the ruler**, not
 | **Mughal** | **Mansabdar** system (Akbar) | Officials were ranked and given land revenue rights in return for supplying troops; not hereditary | Tied nobles' income to service, not birth |
 | **Safavid** | **Ghulams** (Shah Abbas I) | Christian slave soldiers from the Caucasus | Balanced the power of the Qizilbash tribal warriors |
 | **Russia** | **Table of Ranks** (Peter the Great, 1722) | Promotion based on state service, not noble birth | Made nobles serve the tsar |
+| **Tokugawa Japan** | **Salaried samurai** | Samurai were paid stipends in rice and served as officials | Turned warriors into salaried officials who depended on their lords (CED addition) |
 
 ```mermaid
 flowchart LR
@@ -69,6 +70,7 @@ flowchart LR
 | **Qing** | **Mandate of Heaven**, Confucian rituals; support for Tibetan Buddhism | Accepted by Han Chinese, Mongols, and Tibetans |
 | **Mexica (Aztec)** | **Human sacrifice** to the sun and war god Huitzilopochtli | Showed state power; war captives were offered |
 | **Inca** | The **Sapa Inca** was a descendant of the sun god **Inti**; Temple of the Sun (Coricancha) in Cusco | Ruler seen as divine |
+| **Songhai** | **Askia Muhammad** promoted **Islam** and supported Muslim scholars | Strengthened his rule and ties to the Muslim world (CED addition) |
 
 ---
 
@@ -80,7 +82,8 @@ Huge buildings showed **wealth, power, and divine favor**.
 | **Versailles** | France | Louis XIV, court moved in 1682 | Kept nobles close and under watch |
 | **Taj Mahal** | Mughal | Shah Jahan, 1632–1653 | Tomb for his wife Mumtaz Mahal; display of Mughal splendor |
 | **Fatehpur Sikri** | Mughal | Akbar, 1570s | New capital city |
-| **Forbidden City** | Qing | Built under the Ming (1420); used by the Qing | Imperial palace, center of power |
+| **Forbidden City** | Ming (used by the Qing) | Built under the Ming (1420); used by the Qing | Imperial palace, center of power |
+| **Qing imperial portraits** | Qing | Court painters for emperors such as Qianlong | Art that showed the emperor as a powerful, rightful ruler (CED addition) |
 | **Isfahan** | Safavid | Shah Abbas I, capital from 1598 | Grand square and mosques; Persian culture |
 | **Süleymaniye Mosque** | Ottoman | Suleiman I, architect Sinan, 1550–1557 | Islamic leadership and wealth |
 | **St. Petersburg** | Russia | Peter the Great, 1703 | "Window to the West"; symbol of westernization |
@@ -94,6 +97,7 @@ Huge buildings showed **wealth, power, and divine favor**.
 | **Ottoman** | **Tax farming** | The right to collect taxes was sold to individuals, who paid the state up front and then collected from the people |
 | **Mexica (Aztec)** | **Tribute** | Conquered city-states paid goods (cotton, cacao, feathers), recorded in tribute lists |
 | **Inca** | **Mit'a** | A labor tax: people worked on roads, temples, farms, and mines |
+| **Ming** | **Single Whip reform** | Taxes and labor duties were combined into one payment collected in **silver**, a hard currency (CED addition) |
 | **Qing** | Land tax + head tax | Kangxi froze the head tax in 1712 to win peasant support |
 
 ```mermaid

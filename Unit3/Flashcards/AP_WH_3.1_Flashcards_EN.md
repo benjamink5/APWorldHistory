@@ -141,7 +141,7 @@ The Sunni Ottomans defeated the Shi'a Safavids, hardening the Sunni–Shi'a divi
 
 - [ ] **24. What was the Battle of Lepanto (1571)?**
 <details><summary>▶ Answer</summary>
-A naval battle in which a Spanish-Venetian force defeated the Ottomans; an early sign of Ottoman decline
+A naval battle in which a Holy League fleet led by Spain and Venice defeated the Ottomans. The Ottomans rebuilt their fleet within about a year and stayed a major Mediterranean naval power
 </details>
 
 - [ ] **25. What did Russia achieve in 1639?**

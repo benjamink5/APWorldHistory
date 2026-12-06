@@ -32,6 +32,7 @@ flowchart LR
 - **Martin Luther** (1517) attacked indulgences in his **95 Theses**. He taught salvation by **faith alone** and that the **Bible alone** is the authority.
 - **John Calvin** (Geneva) taught **predestination**: God has already chosen who is saved.
 - **Henry VIII** broke with the Pope to end his marriage. In 1534 he made the king head of the **Church of England**.
+- Protestant churches spread across much of **northern Europe** and later went with European settlers to overseas colonies, which helped **Christianity grow**.
 
 ### 2. Catholic Reformation and Wars of Religion (LO-C)
 

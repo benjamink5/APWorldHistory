@@ -155,12 +155,12 @@
 
 ### Question 14: Toussaint L'Ouverture's Constitution
 
-> In 1801, Toussaint L'Ouverture produced a constitution that granted equality and citizenship to all residents of Haiti. Haiti next enacted land reform: plantations were divided up, with the lands distributed among formerly enslaved and free black people.
+> In 1801, Toussaint L'Ouverture produced a constitution that granted equality and citizenship to all residents of Haiti, including the formerly enslaved. Formerly enslaved people now worked on plantations for wages or a share of the crop.
 
 **Compared with the American Revolution, the Haitian Revolution was more radical because it**
 
 (A) created a government that claimed its authority came from the people  
-(B) overturned a slave-based social order and redistributed plantation land  
+(B) overturned a slave-based social order and made formerly enslaved people citizens  
 (C) involved armed fighting against a powerful European colonial empire  
 (D) was inspired by Enlightenment ideas about natural rights and citizenship  
 
@@ -1122,7 +1122,7 @@
 
 ### Question 99: Bismarck's Social Reforms
 
-> Under Chancellor Otto von Bismarck, Germany started workers' accident compensation insurance, unemployment insurance, and old-age pensions. Bismarck was concerned that if his government did not address these problems, socialists and more radical citizens would demand stronger government action.
+> Under Chancellor Otto von Bismarck, Germany started workers' sickness insurance, accident insurance, and old-age and disability insurance. Bismarck was concerned that if his government did not address these problems, socialists and more radical citizens would demand stronger government action.
 
 **Bismarck's reforms were primarily intended to**
 

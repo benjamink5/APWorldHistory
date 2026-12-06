@@ -18,10 +18,12 @@ Between 1450 and 1750, European maritime powers established interconnected globa
    - Coastal states traded captive laborers to Europeans in exchange for manufactured goods, especially gunpowder and firearms.
    - **Militarization & State Growth**: Kingdoms like **Dahomey** and **Asante** expanded aggressively by raiding neighboring inland communities for captives to sell, creating a cycle of gun-slave diplomacy.
    - **Central Africa**: The Kingdom of **Kongo** and the Kingdom of **Benin** engaged with Portuguese traders and Catholic missionaries; Benin artisans incorporated depictions of European soldiers into their famous bronze sculptures.
+   - **Traditional Slavery Continued**: Enslavement in Africa continued in its traditional forms, including incorporation of enslaved persons into households and the export of enslaved persons to the Mediterranean and the Indian Ocean regions. (CED addition)
 2. **Indian Ocean Choke Points & Swahili Decline**:
    - In 1498, Vasco da Gama invaded the thriving commercial city-states of East Africa (Kilwa, Mombasa), bombarding ports and building forts to seize trade, pitching the Swahili coast into prolonged economic decline.
+   - **Continuity of Indian Ocean Trade**: Despite some disruption and restructuring due to the arrival of Portuguese, Spanish, and Dutch merchants, existing trade networks in the Indian Ocean continued to flourish and included intra-Asian trade and Asian merchants (for example, Swahili Arabs, Omanis, Gujaratis, and Javanese). (CED addition)
 3. **Asian Responses: Isolationism and Controlled Trade**:
-   - **Tokugawa Japan**: Initially tolerated Portuguese and Dutch merchants and Jesuit missionaries (St. Francis Xavier, 1549). As Christian converts destroyed Buddhist shrines, the Tokugawa Shogunate perceived Christianity as a subversive threat. By 1587, Christian worship was banned; by the 1630s, the **Sakoku** (closed country) policy expelled foreigners, barred travel abroad, and restricted European trade exclusively to the Dutch at **Deshima Island** in Nagasaki harbor.
+   - **Japan (Hideyoshi and the Tokugawa)**: Japan first welcomed Portuguese merchants and Jesuit missionaries (St. Francis Xavier arrived in 1549, before the Tokugawa); the Dutch arrived around 1600 (trading post at Hirado, 1609). As Christian converts destroyed Buddhist shrines, Japan's rulers came to see Christianity as a subversive threat. In 1587, **Toyotomi Hideyoshi** issued an edict expelling missionaries; the Tokugawa Shogunate (from 1603) banned Christianity in 1614; by the 1630s, the **Sakoku** (closed country) policy expelled foreigners, barred travel abroad, and restricted European trade exclusively to the Dutch at **Deshima Island** in Nagasaki harbor.
    - **Ming & Qing China**: After Zheng He's voyages, the Ming dynasty restricted private maritime commerce, destroyed dockyards, and rebuilt the Great Wall. Although foreign trade was formally restricted, China’s desperate need for American silver to collect taxes eventually compelled the resumption of carefully regulated coastal commerce (the Canton system).
 
 ### B. European Imperial Rivalries on Five Continents
@@ -32,11 +34,12 @@ Between 1450 and 1750, European maritime powers established interconnected globa
 2. **The Americas: Spanish Conquest and Territorial Division**:
    - **Conquest of the Aztec Empire (1521)**: Hernán Cortés, aided by smallpox epidemics and indigenous allies subjugated by the Aztecs (such as the Tlaxcalans), overthrew Tenochtitlán and established the capital of **New Spain** (Mexico City).
    - **Conquest of the Inca Empire (1532–1572)**: Francisco Pizarro captured Incan Emperor Atahualpa at Cajamarca; despite receiving a massive ransom room of gold, the Spanish executed Atahualpa in 1533, completing the conquest of Peru by 1572.
-   - **Treaty of Tordesillas (1494)**: Negotiated by the Papacy, dividing non-Christian lands along a meridian 370 leagues west of the Cape Verde islands: Spain claimed lands west of the line (most of the Americas), while Portugal secured Brazil and lands eastward.
+   - **Treaty of Tordesillas (1494)**: A direct treaty between Spain and Portugal that moved westward the line Pope Alexander VI had drawn in 1493, dividing non-Christian lands along a meridian 370 leagues west of the Cape Verde islands: Spain claimed lands west of the line (most of the Americas), while Portugal secured Brazil and lands eastward.
    - **North American Imperial Contests**: Pedro Menéndez de Avilés founded St. Augustine, Florida (1565); British settlers encroached on Dutch New Amsterdam (seized in 1664) and allied with the Iroquois against New France until the **Great Peace of Montreal (1701)** and the French and Indian War expelled French authority from Canada.
 
 ### C. Coerced Labor Systems
 1. **Chattel Slavery**: An absolute ownership system where human beings are legally classified as private, inheritable property with no legal rights, dominant in Caribbean and Brazilian plantations.
+   - The growth of the plantation economy increased the demand for enslaved labor in the Americas, leading to significant demographic, social, and cultural changes. (CED addition)
 2. **Indentured Servitude**: A contractual labor arrangement where individuals traded 4 to 7 years of agricultural labor in the Americas in exchange for transatlantic passage, shelter, and eventual freedom (common in British North America).
 3. **The Encomienda & Hacienda Systems**:
    - *Encomienda*: Spanish crown granted conquistadores the right to compel indigenous tribute and labor in exchange for food, shelter, and Christian instruction (notoriously brutal and criticized by Bartolomé de Las Casas).
@@ -77,7 +80,7 @@ timeline
     1511 : Portugal seizes Malacca; establishes Indian Ocean choke points
     1521 : Cortés captures Tenochtitlán; Aztec Empire falls
     1532 : Pizarro captures Atahualpa at Cajamarca; Inca Empire falls
-    1565 : Spain founds St. Augustine; annexes the Philippines
+    1565 : Spain founds St. Augustine; begins colonizing the Philippines
     1587 : Toyotomi Hideyoshi expels Christian missionaries from Japan
     1630s : Tokugawa Shogunate enacts Sakoku (closed country policy)
     1756-1763 : Seven Years' War establishes British global naval supremacy
@@ -107,7 +110,7 @@ timeline
 | **Encomienda** | Labor System | Spanish royal grant assigning native labor to settlers with an obligation to Christianize them. |
 | **Hacienda** | Economic Unit | Large rural agricultural estate in Spanish America worked by debt-bound indigenous peasants. |
 | **Mita System (Colonial)** | Labor System | Incan communal rotational labor draft coerced by Spain into mandatory silver mine labor. |
-| **Treaty of Tordesillas (1494)** | Treaty | Papal-brokered agreement dividing the non-European world between Spain and Portugal. |
+| **Treaty of Tordesillas (1494)** | Treaty | Direct Spanish-Portuguese agreement, moving westward the papal line of 1493, dividing the non-European world between Spain and Portugal. |
 | **Sepoys** | Military Unit | Indian troops trained and armed in European military tactics employed by the British East India Company. |
 | **Seven Years' War (1756–1763)** | Global Conflict | Worldwide war between Britain and France, ending French dominance in India and Canada. |
 | **Sakoku** | Political Policy | Japanese Tokugawa policy of strict national seclusion, banning foreigners and foreign travel. |

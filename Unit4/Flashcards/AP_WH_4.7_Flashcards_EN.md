@@ -64,9 +64,9 @@ pie title Flashcard Distribution by Category (Topic 4.7)
   Mughal emperor (1556–1605) who instituted broad religious tolerance, abolishing the *jizya* tax on non-Muslims, marrying Hindu princesses, and hosting interfaith dialogues to integrate his Hindu subjects.
   </details>
 
-- [ ] **Who was Mehmed II in relation to religious minorities?**
+- [ ] **Who was Bayezid II in relation to religious minorities?**
   <details><summary>▶ Answer</summary>
-  The Ottoman sultan who, after conquering Constantinople, formally invited Spanish Jews exiled in 1492 to settle in Istanbul, utilizing their administrative, medical, and printing talents.
+  The Ottoman sultan who formally invited Spanish Jews exiled in 1492 to settle in Istanbul, utilizing their administrative, medical, and printing talents. The textbook names Mehmed II, the conqueror of Constantinople, but Mehmed II died in 1481.
   </details>
 
 - [ ] **Who was Ivan IV ("Ivan the Terrible") regarding the Russian social order?**
@@ -83,9 +83,9 @@ pie title Flashcard Distribution by Category (Topic 4.7)
 
 ### Category 3: Dates & Events
 
-- [ ] **What landmark expulsions occurred in Spain in 1492?**
+- [ ] **What landmark expulsion occurred in Spain in 1492?**
   <details><summary>▶ Answer</summary>
-  Following the completion of the *Reconquista*, Ferdinand and Isabella issued the Edict of Expulsion, forcing all practicing Jews (and later Muslims) to convert to Catholicism or leave Spain.
+  Following the completion of the *Reconquista*, Ferdinand and Isabella issued the Edict of Expulsion, forcing all practicing Jews to convert to Catholicism or leave Spain (the Alhambra Decree). Castile's Muslims faced the same choice in 1502, and their converted descendants, the Moriscos, were expelled in 1609–1614.
   </details>
 
 - [ ] **What transition occurred in China in 1644?**
@@ -110,7 +110,7 @@ pie title Flashcard Distribution by Category (Topic 4.7)
 - [ ] **Why did the Ottoman Empire welcome Sephardic Jewish refugees in 1492?**
   <details><summary>▶ Answer</summary>
   **Cause**: Catholic monarchs expelled Jews from Spain, stripping them of property.  
-  **Effect**: Sultan Mehmed II recognized their valuable commercial connections, linguistic skills, banking acumen, and knowledge of firearm/printing technology, integrating them into the empire.
+  **Effect**: Sultan Bayezid II recognized their valuable commercial connections, linguistic skills, banking acumen, and knowledge of firearm/printing technology, integrating them into the empire.
   </details>
 
 - [ ] **Why did the Qing Dynasty mandate the queue hairstyle for Han Chinese men?**
@@ -144,7 +144,7 @@ pie title Flashcard Distribution by Category (Topic 4.7)
 - [ ] **Compare the social standing and treatment of religious minorities in the Ottoman Empire versus Spain between 1450 and 1750.**
   <details><summary>▶ Answer</summary>
   - **Ottoman Empire**: Practiced institutionalized tolerance; recognized non-Muslims (Christians, Jews) as *dhimmi*, allowing autonomous religious courts (*millet*) in exchange for the *jizya* tax.  
-  - **Spain**: Enforced absolute Catholic orthodoxy; expelled Jews and Muslims (1492) and used the Inquisition to hunt and execute secret practitioners.
+  - **Spain**: Enforced absolute Catholic orthodoxy; expelled Jews (1492), forced Muslims to convert or leave (1502), and used the Inquisition to hunt and execute secret practitioners.
   </details>
 
 - [ ] **Compare the status of Peninsulares versus Criollos in colonial Spanish America.**
@@ -170,6 +170,6 @@ pie title Flashcard Distribution by Category (Topic 4.7)
 - [ ] **[AP Document-Based Practice] Analyze how imperial rulers utilized policies toward religious minorities to consolidate state power between 1450 and 1750.**
   <details><summary>▶ Answer</summary>
   - **Claim**: Imperial rulers strategically adopted either religious tolerance or religious homogenization to centralize authority and eliminate threats to state power.  
-  - **Evidence**: Akbar the Great repealed the jizya and patronized Hindu elites to pacify a fragmented Mughal India, whereas the Spanish monarchs expelled Jews and Muslims in 1492 to forge unified Catholic state identity.  
+  - **Evidence**: Akbar the Great repealed the jizya and patronized Hindu elites to pacify a fragmented Mughal India, whereas the Spanish monarchs expelled Jews in 1492 and forced Muslims to convert or leave in 1502 to forge unified Catholic state identity.  
   - **Reasoning**: While tolerance integrated diverse economic and military talents into multiethnic land empires, religious uniformity consolidated royal sovereignty by equating obedience to the crown with religious orthodoxy.
   </details>

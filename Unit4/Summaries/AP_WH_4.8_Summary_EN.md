@@ -28,7 +28,9 @@ flowchart LR
 ### 1. Trade: What Changed and What Stayed
 
 - Ships crossed oceans with tools **borrowed from many cultures**: the **astrolabe**, the **magnetic compass**, and the **lateen sail**. New ships had special jobs, such as Portuguese **caravels** and Dutch **fluyts**.
+- Sailors also learned the **winds and currents**, such as the trade winds and the Portuguese *volta do mar* (a wide loop into the Atlantic to catch good winds).
 - Change: Europeans became the main **ocean carriers** and built the **Atlantic System**, a three-way trade of European goods and guns, African forced labor, and American raw goods.
+- Fights over trade led to **wars between states**, such as the **Anglo-Dutch Wars** of the 1600s.
 - Continuity: **trade inside Asia kept thriving**. Indian cotton and Chinese silk and porcelain stayed in demand. Europeans often worked as **middlemen** and had to follow the customs laws of strong Asian land empires.
 
 ### 2. Silver and the Rise of Capitalism
@@ -42,6 +44,7 @@ flowchart LR
 - Continuity: **serfdom** grew stronger in Russia with the **Law of 1649**, and peasant farming continued across Afro-Eurasia.
 - Change: forced labor grew much **bigger and harsher** to serve world markets.
 - The Americas used **chattel slavery** (people owned as property, passed to their children), **indentured servitude**, the Spanish **encomienda**, debt labor on **haciendas**, and the **mita** in silver mines.
+- Farming was still the main work, but **making goods** changed: in Western Europe, merchants paid rural families to spin and weave at home, and India and China made more cotton, silk, and porcelain for world markets. The **environment** changed too, as forests were cut down for plantations.
 
 ### 4. Society: New Social Orders
 
