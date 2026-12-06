@@ -72,7 +72,7 @@ pie showData title Card Mix (27)
 - [ ] **8. What did Toussaint L'Ouverture's 1801 constitution do?**
   <details><summary>▶ Answer</summary>
 
-  Granted equality and citizenship to all residents and made him governor for life; land reform then divided plantations among formerly enslaved and free black people.
+  Granted equality and citizenship to all residents and made him governor for life. To keep exports running, Toussaint kept the plantation system: formerly enslaved people had to keep working on plantations for wages or a share of the crop. The textbook says land reform divided plantations among formerly enslaved and free black people; many accounts say large-scale land distribution came only after independence.
 
   </details>
 
@@ -197,7 +197,7 @@ pie showData title Card Mix (27)
 - [ ] **25. Compare the Haitian and French revolutions.**
   <details><summary>▶ Answer</summary>
 
-  **Claim:** Both grew from the Enlightenment idea of natural rights, but the Haitian Revolution was more radical because it was led by people with no rights at all.<br><br>**Evidence:** French commoners rebelled against the legal estates and abolished feudalism (1789); in Haiti, enslaved Africans and Maroons ended slavery, redistributed plantations (1801), and won independence (1804).<br><br>**Reasoning:** Because the restraint in Haiti — slavery — was far more severe, its revolution overturned the whole social and colonial order, not just the political system.
+  **Claim:** Both grew from the Enlightenment idea of natural rights, but the Haitian Revolution was more radical because it was led by people with no rights at all.<br><br>**Evidence:** French commoners rebelled against the legal estates and abolished feudalism (1789); in Haiti, enslaved Africans and Maroons ended slavery, made all residents citizens (1801), and won independence (1804).<br><br>**Reasoning:** Because the restraint in Haiti — slavery — was far more severe, its revolution overturned the whole social and colonial order, not just the political system.
 
   </details>
 

@@ -28,6 +28,7 @@ flowchart LR
 ### 2. Disease and the Great Dying (LO-D)
 - Indigenous Americans had **no immunity** (natural protection) to Afro-Eurasian diseases, because they had been isolated so long.
 - **Smallpox** was the biggest killer. **Measles**, influenza, **malaria**, and typhus also spread. **Mosquitoes** and black rats came too, and mosquitoes spread malaria and yellow fever.
+- No one brought the mosquitoes and rats **on purpose**. They came along by accident.
 - Within a century, **50% to 90%** of indigenous Americans died. This is called the **Great Dying**.
 - So many leaders, priests, warriors, and farmers died that resistance grew weak. This helped the **Spanish and Portuguese conquest**.
 ### 3. From Afro-Eurasia to the Americas (LO-D)
@@ -43,6 +44,7 @@ flowchart LR
 ### 5. Sugar, Slavery, and the African Diaspora (LO-D)
 - Brazil was ideal for **sugarcane**. Indigenous workers died of disease or escaped, so Portuguese planters turned to the **Transatlantic Slave Trade**.
 - **Engenhos** were Brazilian sugar plantations with mills. The work was deadly.
+- Cash crops such as sugar were grown with **forced labor** and sold mostly in **Europe and the Middle East**.
 - Over **90%** of enslaved Africans were taken to the Caribbean and South America, especially Brazil. Only about 6% went to British North America.
 - The **African Diaspora** (the forced scattering of Africans) shaped American cultures: **creole languages** such as Gullah, music such as spirituals and blues, and foods such as **gumbo**.
 

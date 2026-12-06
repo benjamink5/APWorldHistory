@@ -34,6 +34,7 @@ flowchart LR
 ### 3. Spain: Across the Atlantic and Pacific (LO-C)
 - **Christopher Columbus** (1492), sponsored by **Queen Isabella and King Ferdinand**, sailed west looking for Asia. He began lasting European contact with the **Americas**.
 - **Ferdinand Magellan's** expedition (1519–1522) was the first to sail **around the world**. Magellan himself was killed in the Philippines (1521).
+- Spain's voyages across the Atlantic and the Pacific made Europeans **much more interested** in ocean travel and trade.
 - Spain founded **Manila** (1571). The **Manila Galleons** carried **Mexican silver** across the Pacific to trade for Chinese silk and porcelain. Missionaries converted most Filipinos to Catholicism.
 ### 4. England, France, and the Dutch: Northern Routes (LO-C)
 - These states looked for a **Northwest Passage**, a sea route through North America to Asia.

@@ -25,6 +25,7 @@ flowchart LR
 
 ### 1. New Ways to Pay for Empire (LO-H)
 
+- **Mercantilism** was an economic policy: a state grew strong by selling more than it bought (a **favorable balance of trade**) and by using **colonies** for raw materials and as markets for its goods. Joint-stock companies grew out of these ideas.
 - A **joint-stock company** was a business owned by many investors who bought **shares**. They split the profits and the risks of long sea voyages.
 - **Limited liability** meant an investor could lose only the money he put in. This made more middle-class people willing to invest.
 - The most famous were the **British East India Company** (1600) and the **Dutch East India Company, or VOC** (1602). Spain and Portugal instead kept **royal monopolies**: only the crown, or a body it chose, could run the trade.
@@ -34,6 +35,7 @@ flowchart LR
 - The Commercial Revolution had four drivers: **overseas colonies**, new ocean trade routes, **population growth** in Europe, and **inflation** (rising prices).
 - Dutch merchants were the "**middlemen of Europe**," with fleets of light ships called **fluyts**. Amsterdam opened a **stock exchange** in 1602 and the **Bank of Amsterdam** in 1609.
 - New stock markets also brought **speculation** (risky buying in hope of quick profit). In the early 1700s, the **South Sea Bubble** in Britain and the **Mississippi Bubble** in France burst and wiped out fortunes.
+- As demand for food and goods grew, **peasants and artisans** worked harder in many places: wool and linen in Western Europe, cotton in India, and silk in China.
 
 ### 3. The Atlantic System and the Silver Trade (LO-I)
 
@@ -41,6 +43,7 @@ flowchart LR
 - By the 1700s, **sugar** passed silver as the most profitable product of the Atlantic world.
 - Silver from **Potosí** and Zacatecas went across the Atlantic to Europe, and across the Pacific on the **Manila Galleons** to Asia.
 - China's **Single Whip Law** made people pay taxes in silver, so China pulled in the world's silver and paid for it with **silk, tea, and porcelain**.
+- **Regional markets** across Afro-Eurasia kept doing well, using old ways of trading and new European shipping services.
 
 ### 4. Fighting Over Trade (LO-H)
 
@@ -54,6 +57,8 @@ flowchart LR
 - **Dahomey** and **Oyo** traded captives for European guns and had to keep raiding their neighbors. **Kongo** was weakened by civil war. American crops such as **manioc (cassava)**, maize, and peanuts helped Africa's population partly recover.
 - Spain ruled New Spain and Peru through **viceroys** (royal governors), checked by royal courts called **audiencias**.
 - Catholic friars such as **Diego de Landa** called Native religion demonic. They **burned Native books (codices)** and destroyed shrines, so many records of the past were lost forever.
+- The Atlantic trade **mixed** African, American, and European peoples and cultures, in food, music, and religion. Every group added to the mix.
+- Religions spread and **blended**. **Vodou** (Haiti) and **Santería** (Cuba) mixed West African religions with Catholic saints. In Mexico, the **Virgin of Guadalupe** joined Catholic and indigenous traditions.
 
 ## Must-Know Terms & People
 

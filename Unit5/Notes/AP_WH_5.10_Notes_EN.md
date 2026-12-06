@@ -28,6 +28,7 @@
 - Western Europe and the U.S. continued to dominate the global economy, while Middle Eastern and Asian manufacturing declined.
 - Continuity in raw materials: Latin America and Africa supplied minerals and metals; Egypt, South Asia, and the Caribbean exported cotton; Southeast Asia supplied spices plus rubber, tin, and timber.
 - Change: steamships, interior railroads, and the telegraph opened untapped resources and made moving goods and people cheaper, increasing global trade.
+- Migration: industrial jobs and cheaper steamship and rail travel let many people migrate, from the countryside to industrial cities and across oceans to new regions (see Unit 6). *(CED addition)*
 
 ```mermaid
 flowchart LR
@@ -51,9 +52,10 @@ flowchart LR
 - Continuity: like Enlightenment thinkers, people demanded natural rights — to petition, protest, and rebel — sometimes based on nationalism.
 - Change: movements were tied to the interests of the growing middle and working classes; labor leaders proposed international unions, but most protests sought the vote and an end to aristocratic privilege.
 - Revolutions of 1848: Paris demanded press freedom; Berlin a parliament to check the monarch; Hungarian cities freedom from Austria.
+- Change: revolutions and nationalism created new nation-states, such as Haiti (1804) and the other new states of Latin America, the Kingdom of Italy (1861), and the German Empire (1871) (see 5.2). *(CED addition)*
 - Voting rights spread to city dwellers, non-landowners, and eventually workers — but only men; women in Western industrial countries won the vote in the early 1900s.
 - Rights came through legislation (Britain) or through protest and revolution; where the middle class was large, democracy emerged, and where it was small, dictatorships remained.
-- Bismarck's Germany created the most comprehensive worker protections — accident insurance, unemployment insurance, and old-age pensions — to head off socialist demands; these reforms spread worldwide.
+- Bismarck's Germany created the most comprehensive worker protections — sickness insurance (1883), accident insurance (1884), and old-age and disability insurance (1889) — to head off socialist demands; these reforms spread worldwide.
 - Labor parties emerged, pushing for minimum wages, shorter days, paid sick and holiday leave, and health and unemployment insurance.
 
 ## 5. Continuities in Coerced Labor
@@ -112,7 +114,7 @@ mindmap
 | **Strike** | Workers stopping work to win concessions |
 | **Revolutions of 1848** | European uprisings for press freedom, parliaments, and national freedom |
 | **Labor party** | Political party representing the working class |
-| **Social insurance** | Accident, unemployment, and old-age protection (Bismarck) |
+| **Social insurance** | Sickness, accident, and old-age and disability insurance (Bismarck) |
 | **Coerced labor** | Labor forced through slavery, serfdom, or debt |
 
 ## Notes on Sources
@@ -120,4 +122,5 @@ mindmap
 - The textbook says factories were built in cities "mainly due to a new steam engine design invented by James Watt"; Watt improved an existing engine (Newcomen's) rather than inventing it.
 - "Women would not gain the right to vote in Western industrial countries until the early 20th century" — consistent with 5.8's British dates (1918 partial, 1928 equal).
 - The text calls the uprisings "the Revolution of 1848" (singular); they are usually called the Revolutions of 1848.
+- Bismarck's social insurance: the textbook lists accident compensation insurance, unemployment insurance, and old-age pensions. His programs were sickness insurance (1883), accident insurance (1884), and old-age and disability insurance (1889); Germany added unemployment insurance only in 1927.
 - The textbook does not discuss slavery, serfdom, or indentured labor in 5.10; that section is a (CED addition) because coerced labor is a common AP continuity example.

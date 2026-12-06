@@ -37,7 +37,7 @@ gantt
     Mexica (Aztec) :1428, 1521
     Inca           :1438, 1533
 ```
-> Note: in 3.1 the textbook dates the Safavid end to the Zand Dynasty in 1760; 1736 here is the year the last Safavid shah was replaced by Nader Shah. Either is acceptable if you explain it.
+> Note: Afghan invaders took Isfahan in 1722. In 1736 Nader Shah deposed the last Safavid ruler and founded the Afsharid dynasty, so 1736 is the end date. The Zand dynasty came later (from c. 1751).
 
 ---
 
@@ -49,7 +49,7 @@ gantt
 | **Religion used for legitimacy** | Sunni Islam; sultan as caliph | Shi'a Islam as state religion | Islam; Akbar's tolerance | Mandate of Heaven, Confucianism | Orthodox Christianity; tsar's divine right |
 | **Elite soldiers / officials** | Devshirme, Janissaries | Ghulams | Mansabdars | Civil service exam; Manchu banners | Table of Ranks; Cossacks |
 | **Tax system** | Tax farming | Land taxes, silk trade | Zamindars | Land + head tax | Taxes on serfs, fur tribute |
-| **Monuments** | Süleymaniye Mosque | Isfahan | Taj Mahal | Forbidden City | St. Petersburg |
+| **Monuments** | Süleymaniye Mosque | Isfahan | Taj Mahal | Forbidden City (built by the Ming; Qing imperial palace) | St. Petersburg |
 | **Gunpowder role** | Cannons at Constantinople (1453) | Adopted after Chaldiran (1514) | Babur's guns at Panipat (1526) | Firearms in frontier wars | Firearms in Siberian expansion |
 | **Main religious tension** | Vs. Shi'a Safavids | Vs. Sunni Ottomans | Hindu–Muslim; Sikhs | Tibet, Xinjiang Muslims | Old Believers; non-Orthodox peoples |
 
@@ -79,7 +79,7 @@ mindmap
       Table of Ranks
     Monuments
       Taj Mahal
-      Forbidden City
+      Forbidden City, Ming-built Qing palace
     Taxation
       Zamindars
       Tax farming
@@ -101,6 +101,7 @@ flowchart LR
 - **Ottoman millet system**: Christian and Jewish communities ran their own religious and legal affairs and paid the jizya
 - **Safavid**: pushed Shi'a conversion across Persia
 - **Mughal**: changed with each ruler (Akbar tolerant, Aurangzeb strict)
+- **Syncretism (review KC-4.1.VI)**: contact between faiths also produced blended beliefs. **Sikhism** mixed elements of Hinduism and Islam, and Akbar promoted **Din-i Ilahi**, a blend of faiths for his court (3.3) (CED addition)
 
 ### 2. Outsider rulers vs. the majority
 | Empire | Approach |
@@ -119,7 +120,8 @@ flowchart LR
 ### 4. Land-based vs. maritime focus
 - **Land-based empires** (this unit): power came from armies, land taxes, and control of territory
 - **Maritime empires** (Unit 4: Portugal, Spain, Britain): power came from navies and overseas trade
-- Exception: the Ottomans also had a strong Mediterranean navy until Lepanto (1571)
+- **Review KC-4.1**: transoceanic voyages linked the Eastern and Western Hemispheres and transformed trade. The new maritime empires grew out of that ocean trade, while the land-based empires drew most of their wealth from land, taxes, and armies (CED addition)
+- Exception: the Ottomans also had a strong Mediterranean navy. They lost the Battle of Lepanto (1571) but rebuilt their fleet within about a year and stayed a major naval power
 
 ---
 

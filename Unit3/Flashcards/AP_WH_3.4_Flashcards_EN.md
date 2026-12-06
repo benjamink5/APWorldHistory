@@ -62,7 +62,7 @@ Powerful nobles competing with the ruler; all three created officials whose posi
 
 - [ ] **9. Name monuments from three different empires.**
 <details><summary>▶ Answer</summary>
-Taj Mahal (Mughal), Forbidden City (Qing), Süleymaniye Mosque (Ottoman), Isfahan (Safavid), St. Petersburg (Russia)
+Taj Mahal (Mughal), Forbidden City (built by the Ming; Qing imperial palace), Süleymaniye Mosque (Ottoman), Isfahan (Safavid), St. Petersburg (Russia)
 </details>
 
 - [ ] **10. What population challenge did all these empires face?**
@@ -96,7 +96,7 @@ Russia westernized under Peter the Great; the Qing limited trade to Canton and r
 
 - [ ] **15. How was the Ottoman Empire unusual among land-based empires?**
 <details><summary>▶ Answer</summary>
-It also had a strong navy in the Mediterranean (until Lepanto, 1571)
+It also had a strong navy in the Mediterranean. It lost the Battle of Lepanto (1571) but rebuilt its fleet within about a year
 </details>
 
 ---

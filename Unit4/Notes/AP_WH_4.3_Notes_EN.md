@@ -32,6 +32,7 @@ The voyage of Christopher Columbus in 1492 permanently linked the Eastern and We
 - **Animals**: Horses, cattle, pigs, sheep, goats, chickens.
   - *Ecological & Cultural Impact*: Domesticated livestock caused overgrazing and soil erosion; pigs reproduced rapidly, destroying native flora. The **horse** radically transformed Native American Plains cultures, boosting buffalo-hunting efficiency, nomadic warfare, and social stratification based on horse ownership.
 - **Pests & Vectors**: Mosquitoes (spreading yellow fever and malaria), black rats.
+  - The transfer of these disease vectors, including mosquitoes and rats, was unintentional. (CED addition)
 
 #### 2. Western Hemisphere to Eastern Hemisphere (Americas to Afro-Eurasia)
 - **Crops**: Maize (corn), potatoes, sweet potatoes, tomatoes, beans, peppers, cacao, peanuts, manioc (cassava), tobacco.
@@ -46,6 +47,7 @@ The voyage of Christopher Columbus in 1492 permanently linked the Eastern and We
 2. **Expansion to Spanish and Northern European Colonies**:
    - Spanish colonies returned to plantation agriculture in the Caribbean, prioritizing sugar and tobacco over silver.
    - Over 90% of all enslaved Africans were transported to the Caribbean and South America (especially Brazil); only approximately 6% went to British North America.
+   - Cash crops were grown primarily on plantations with coerced labor and were exported mostly to Europe and the Middle East. (CED addition)
 
 ### E. The African Diaspora and Cultural Synthesis in the Americas
 1. **African Diaspora**: The forced dispersion of millions of Africans across the Atlantic.

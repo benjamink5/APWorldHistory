@@ -32,6 +32,7 @@ flowchart LR
 - **Qing civil service exam:** kept from the Ming, it tested the **Confucian classics**, so officials were chosen by merit. Manchu and Han officials were often paired in the same post.
 - **Mughal mansabdars** (under Akbar): officials were ranked and given land revenue rights in return for **supplying troops**. The rank was **not hereditary**.
 - **Safavid ghulams** were Christian slave soldiers from the Caucasus. **Russia's Table of Ranks** (1722) based promotion on **state service**, not noble birth.
+- In **Tokugawa Japan**, samurai were paid stipends in rice, which turned warriors into **salaried officials**.
 
 ### 2. Religious Ideas (LO-B)
 
@@ -40,6 +41,7 @@ flowchart LR
 - The Safavids made **Shi'a Islam** the state religion, which united Persia and set it apart from the Ottomans.
 - The Qing used the **Mandate of Heaven** and Confucian rituals, and supported Tibetan Buddhism.
 - The **Mexica (Aztecs)** offered war captives in **human sacrifice** to the sun and war god. The **Sapa Inca** (Inca ruler) was seen as a descendant of the sun god Inti.
+- In West Africa, **Askia Muhammad** of **Songhai** promoted **Islam** to strengthen his rule.
 
 ### 3. Art and Monumental Architecture (LO-B)
 
@@ -48,6 +50,7 @@ flowchart LR
 - **Taj Mahal** (Mughal): Shah Jahan built it as a tomb for his wife, a display of Mughal splendor.
 - **Isfahan** (Safavid capital from 1598) and the **Süleymaniye Mosque** (Ottoman) showed Persian culture and Islamic leadership.
 - **St. Petersburg** (Russia, 1703) was Peter the Great's "window to the West."
+- Art did the same work: **Qing imperial portraits** showed the emperor as a powerful, rightful ruler.
 
 ### 4. Tax Collection Systems (LO-B)
 
@@ -55,6 +58,7 @@ flowchart LR
 - **Tax farming** (Ottoman): the state **sold the right** to collect taxes. The buyer paid the state up front, then collected from the people.
 - **Tribute** (Mexica): conquered city-states paid goods such as cotton, cacao, and feathers, recorded in **tribute lists**.
 - **Mit'a** (Inca): a **labor tax**. People worked on roads, temples, farms, and mines.
+- The **Ming** combined taxes into one payment in **silver** (hard currency) under the **Single Whip** reform.
 - The Qing collected land and head taxes. In 1712 **Kangxi froze the head tax** to win peasant support.
 
 ### 5. Absolute Monarchs and the Limits of Power (LO-B)

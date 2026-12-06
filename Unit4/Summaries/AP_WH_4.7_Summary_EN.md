@@ -29,6 +29,7 @@ flowchart LR
 
 - The Ottomans welcomed **Sephardic Jews** (Jews from Spain) to Istanbul. As **dhimmi** (protected non-Muslims), minorities kept their faith but paid the **jizya** tax, lived in set quarters, and could not hold top offices.
 - **Women's status varied by class.** In "**harem politics**," elite wives and mothers held real power. **Roxelana**, an enslaved captive, married Suleiman the Magnificent and put her son on the throne.
+- Outside the harem, most women worked in homes, fields, and markets, and **enslaved women** had the lowest status. Under Islamic law, Muslim women could **own and inherit property** and go to court.
 - In Mughal India, a Muslim minority ruled a Hindu majority. **Akbar** (1556–1605) **abolished the jizya**, funded Hindu temples, and held interfaith debates to unite the empire.
 
 ### 2. Qing China: A New Manchu Elite
@@ -40,6 +41,7 @@ flowchart LR
 ### 3. Old Elites vs. Strong Rulers: Europe, Russia, Ottomans
 
 - Europe expelled Jews (England 1290, France 1394, **Spain 1492**). Many Jews later became vital to **Dutch and English** trade and banking.
+- **Portugal** also ordered its Jews out in 1496–97, but many were forced to be baptized instead.
 - **Existing elites** (old ruling groups) lost power: cannons broke nobles' castles, and **Louis XIV** made French nobles live at **Versailles** under watch. In England and the Netherlands, landowners kept power through **Parliament**. Ottoman sultans kept their cavalry elite loyal with **timars**.
 - In Russia, **Ivan IV** crushed the **boyars** (old nobles). Yet the **Law of 1649** tied **serfs** to the land to keep the boyars loyal.
 

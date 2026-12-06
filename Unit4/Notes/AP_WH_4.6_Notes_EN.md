@@ -49,6 +49,7 @@ As early modern states consolidated centralized royal authority, imposed heavy t
 1. **Maroon Communities and Jamaican Maroon Wars**:
    - **Maroons**: Communities of Africans in the Caribbean who escaped chattel slavery and formed heavily defended independent settlements in mountainous interiors.
    - In Jamaica, **Queen Nanny** united the Windward Maroons and waged guerrilla warfare against British forces (**Maroon Wars**, 1728–1740), forcing the British crown to sign treaties recognizing maroon autonomy.
+   - **Maroons in Brazil**: Escaped enslaved people in Brazil also formed maroon communities called **quilombos**. The largest, **Palmares**, lasted for decades in the 1600s until Portuguese colonial forces destroyed it in 1694. (CED addition)
 2. **The Gloucester County Rebellion (1663)**:
    - In Virginia, enslaved Africans and white European indentured servants conspired together to demand freedom from the colonial governor, representing an early multiracial cross-class coalition that terrified the planter elite. The conspiracy was betrayed and crushed before enactment.
 3. **Metacom’s War (King Philip’s War, 1675–1678)**:

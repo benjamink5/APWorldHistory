@@ -46,6 +46,7 @@ flowchart LR
 - The Pueblo stayed free for **12 years**, until the Spanish came back in 1692. After that, the Spanish allowed more Native practices and asked for less labor.
 - In **Metacom's War** (King Philip's War, 1675–1678), New England tribes led by Metacom fought English settlers who took their land. Metacom was killed, and the tribes of southern New England were almost fully defeated.
 - **Maroons** were Africans who escaped slavery and built armed, independent towns in the mountains of the Caribbean. In Jamaica, **Queen Nanny** led them in the **Maroon Wars** (1728–1740), and Britain signed treaties that let them **rule themselves**.
+- In **Brazil**, escaped slaves built maroon communities called **quilombos**. The largest, **Palmares**, lasted for decades until the Portuguese destroyed it in 1694.
 - In Virginia in 1663, enslaved Africans and white indentured servants planned a revolt together to win their freedom (the **Gloucester County Rebellion**). It was betrayed and crushed before it began.
 
 ### 5. Challenges to Kings in Western Europe (LO-L)

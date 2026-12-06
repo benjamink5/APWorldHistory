@@ -8,7 +8,7 @@
 ### Empire Lifespans
 ```mermaid
 gantt
-    title Major Land-Based Empires, 1450–1750 (dates per textbook)
+    title Major Land-Based Empires, 1450–1750 (dates per textbook, Safavid end per most accounts)
     dateFormat YYYY
     axisFormat %Y
     section East Asia
@@ -16,7 +16,7 @@ gantt
     Qing Dynasty          :1644, 1911
     section Islamic Gunpowder Empires
     Ottoman Empire        :1300, 1918
-    Safavid Empire        :1501, 1760
+    Safavid Empire        :1501, 1736
     Mughal Empire         :1526, 1857
     section Europe & Russia
     Reign of Ivan IV      :1547, 1584
@@ -40,7 +40,7 @@ timeline
     1644 : Manchus found the Qing
     1683 : Second siege of Vienna fails (Ottoman turning point)
     1722 : Afghan revolt (Safavid collapse)
-    1760 : Zand Dynasty replaces the Safavids
+    1736 : Nader Shah deposes the last Safavid ruler (Afsharid dynasty)
     1793 : Qianlong rejects British trade request
     1796–1804 : White Lotus Rebellion
 ```
@@ -179,10 +179,15 @@ flowchart LR
         MU["🐘 Mughal<br/>Capital: Delhi<br/>Hindu-majority society"]
     end
     O <-->|"Sunni vs. Shi'a conflict<br/>Chaldiran 1514"| S
-    S <--> MU
+    S <-->|"rivalry over Kandahar"| MU
     T["Tamerlane · Samarkand"] -.->|descendant Babur| MU
     T -.->|ghazi ideal| O
 ```
+
+### State Rivalries
+- **Safavid–Mughal conflict**: the Safavids and Mughals were rivals over the border city of **Kandahar** (in present-day Afghanistan), which changed hands between them several times (CED addition)
+- **Songhai Empire's conflict with Morocco**: Morocco's Saadian army, armed with gunpowder weapons, defeated Songhai at the **Battle of Tondibi** in 1591 (CED addition)
+- Like the Sunni–Shi'a Ottoman–Safavid rivalry, these cases show that political and religious disputes led to rivalries and conflict between states (CED addition)
 
 ### Comparing the Three Empires
 ```mermaid
@@ -221,7 +226,7 @@ mindmap
 
 ---
 
-## 🕌 The Safavids (1501–1760s)
+## 🕌 The Safavids (1501–1736)
 - Began as the **Safavid order of Sufism** (northern Azerbaijan)
 - **Ismail**: conquered Persia and proclaimed himself **shah** in 1501
 - Weaknesses: no navy, and a border with the powerful Ottomans
@@ -258,9 +263,11 @@ flowchart TD
 
 | Empire | Causes of Decline |
 |---|---|
-| **Ottoman** | Defeat at the **Battle of Lepanto** (1571) by a Spanish-Venetian force. Weak sultans and **harem politics**. **Failed siege of Vienna (1683)** was the turning point. Greek independence (1821) → **"Sick Man of Europe"** |
-| **Safavid** | Lavish rulers and heavy taxes after Abbas. **Afghan revolt (1722)**; Mahmud declared himself shah. Ottomans and Russians seized territory. Replaced by the **Zand Dynasty** in 1760 |
+| **Ottoman** | Defeat at the **Battle of Lepanto** (1571) by a Holy League fleet led by Spain and Venice, though the Ottomans rebuilt their fleet within about a year. Weak sultans and **harem politics**. **Failed siege of Vienna (1683)** was the turning point. Greek independence (1821) → **"Sick Man of Europe"** |
+| **Safavid** | Lavish rulers and heavy taxes after Abbas. **Afghan revolt (1722)**; Mahmud declared himself shah. Ottomans and Russians seized territory. In **1736** Nader Shah deposed the last Safavid ruler and founded the **Afsharid dynasty** |
 | **Mughal** | **Aurangzeb (r. 1658–1707)**: southern expansion drained the treasury; persecution of Sikhs, Hindus, and other religious minorities sparked revolts. After his death Britain and France expanded their influence; Britain ruled by the 19th century |
+
+> ⚠️ The textbook ends the Safavid Empire in 1760, when the Zand dynasty took over. Many accounts say Safavid rule ended in 1736, when Nader Shah deposed the last Safavid ruler; the Zand dynasty came later (from c. 1751). Check how your teacher presents this.
 
 ```mermaid
 flowchart TD
@@ -268,8 +275,8 @@ flowchart TD
     ROOT --> O["Ottoman"]
     ROOT --> S["Safavid"]
     ROOT --> M["Mughal"]
-    O --> O1["1571 Lepanto defeat"] --> O2["Weak sultans & harem politics"] --> O3["1683 Vienna siege fails"] --> O4["1821 Greek independence<br/>Sick Man of Europe"]
-    S --> S1["Luxury & heavy taxes"] --> S2["1722 Afghan revolt"] --> S3["Ottoman & Russian land grabs"] --> S4["1760 Zand Dynasty"]
+    O --> O1["1571 Lepanto defeat<br/>fleet rebuilt within about a year"] --> O2["Weak sultans & harem politics"] --> O3["1683 Vienna siege fails"] --> O4["1821 Greek independence<br/>Sick Man of Europe"]
+    S --> S1["Luxury & heavy taxes"] --> S2["1722 Afghan revolt"] --> S3["Ottoman & Russian land grabs"] --> S4["1736 Nader Shah<br/>Afsharid dynasty"]
     M --> M1["Aurangzeb's southern campaigns"] --> M2["Religious persecution → revolts"] --> M3["British & French advance"] --> M4["British rule in 19th century"]
 ```
 

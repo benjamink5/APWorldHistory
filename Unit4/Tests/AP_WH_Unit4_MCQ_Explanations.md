@@ -159,7 +159,7 @@
 
 - **(A)** Iberian exploration was financed chiefly by private joint-stock companies — 합자회사는 17세기 영국·네덜란드의 특징입니다. 스페인·포르투갈은 왕실이 직접 투자했습니다.
 - **(B)** European monarchs supported exploration mainly to establish religious toleration — 스페인 왕실은 오히려 가톨릭 확산과 종교적 통일(1492년 유대인 추방)을 추구했습니다.
-- **(C)** The papacy directly funded and commanded most Atlantic expeditions — 교황은 토르데시야스 조약 등에서 중재 역할을 했지만, 자금을 대고 지휘한 주체는 국왕이었습니다.
+- **(C)** The papacy directly funded and commanded most Atlantic expeditions — 교황은 1493년 분할선을 그었고(스페인과 포르투갈은 토르데시야스 조약에서 이를 직접 서쪽으로 옮겼습니다), 자금을 대고 지휘한 주체는 국왕이었습니다.
 
 ---
 
@@ -379,7 +379,7 @@
 
 **정답:** (B) limit destabilizing foreign influence while keeping a tightly controlled channel of trade
 
-**해설:** 일본 정부는 기독교 확산이 사회 질서와 정치 권위를 위협한다고 보고 1587년 기독교 의례를 금지, 1630년대에 외국인 추방·해외 도항 금지를 실시했습니다. 그러나 나가사키 데지마의 네덜란드 상인과 중국 무역은 허용했습니다. '완전한 고립'은 가장 흔한 함정입니다. ※ 1587년 금지령은 도쿠가와 막부 성립(1603) 이전 도요토미 히데요시가 내린 것입니다.
+**해설:** 일본 정부는 기독교 확산이 사회 질서와 정치 권위를 위협한다고 보고 1587년 기독교 의례를 금지, 1630년대에 외국인 추방·해외 도항 금지를 실시했습니다. 그러나 나가사키 데지마의 네덜란드 상인과 중국 무역은 허용했습니다. '완전한 고립'은 가장 흔한 함정입니다. ※ 1587년 금지령은 도쿠가와 막부 성립(1603) 이전 도요토미 히데요시가 내린 것이며, 도쿠가와 막부는 1614년에 기독교를 금지했습니다. 네덜란드인은 16세기 중반이 아니라 1600년경에 왔습니다(1609년 히라도 상관 개설).
 
 **CED 연결:** Tokugawa 'Closed Country' (Sakoku) policies restricted Christianity and foreigners but preserved limited Dutch and Chinese trade.
 
@@ -901,7 +901,7 @@
 |:-:|:--|:--|
 | Q10 | 필리핀 병합 1521년 | 1521년은 마젤란 도착(영유권 주장), 실질적 식민화는 1565년 이후 |
 | Q30 | 전투 1590년 | 톤디비 전투는 1591년 |
-| Q21 | 1587년 '일본 정부'의 기독교 금지 | 도쿠가와 막부(1603) 이전 도요토미 히데요시의 금령 |
+| Q21 | 1587년 '일본 정부'의 기독교 금지; 16세기 중반 네덜란드인 내항 | 도쿠가와 막부(1603) 이전 도요토미 히데요시의 금령; 네덜란드인은 1600년경 도착 |
 | Q37 | 1774년 | 1773년 시작 ~ 1775년 진압 |
 | Q42 | 메흐메트 2세가 유대인 수용 | 메흐메트 2세는 1481년 사망, 1492년 술탄은 바예지드 2세 |
 | Q17 | 얌과 마니옥이 브라질에서 전래 | 얌은 아프리카 원산; 아메리카 작물은 마니옥·옥수수·땅콩 |

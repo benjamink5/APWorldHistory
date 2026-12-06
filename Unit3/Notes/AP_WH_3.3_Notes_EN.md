@@ -80,6 +80,7 @@ flowchart LR
 - Western Christianity split for good
 - Power of the Pope fell; **power of monarchs and states rose**
 - Jesuit missions spread Catholicism worldwide
+- Protestantism spread across much of northern Europe and later traveled with European settlers to colonies overseas, so both the Protestant and Catholic reformations contributed to the growth of Christianity (CED addition)
 
 ---
 

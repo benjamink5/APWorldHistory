@@ -40,7 +40,7 @@ pie title Flashcard Distribution by Category (Topic 4.4)
 
 - [ ] **What was the Treaty of Tordesillas (1494)?**
   <details><summary>▶ Answer</summary>
-  A papal-brokered treaty dividing newly discovered non-Christian lands between Spain (west of the 370-league meridian) and Portugal (east of the line, granting them Brazil and African/Asian routes).
+  A direct treaty between Spain and Portugal, moving westward the line Pope Alexander VI had drawn in 1493, dividing newly discovered non-Christian lands between Spain (west of the 370-league meridian) and Portugal (east of the line, granting them Brazil and African/Asian routes).
   </details>
 
 - [ ] **Who were the sepoys?**

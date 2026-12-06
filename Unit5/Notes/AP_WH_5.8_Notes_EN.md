@@ -22,12 +22,14 @@
 - In Britain unions had to organize in secret for most of the 1800s because the government saw them as enemies of trade; they became more accepted by the 1900s.
 - Unions eventually won minimum wage laws, hour limits, overtime pay, and the five-day work week.
 - Luddites (1811–1816) smashed machines; the Factory Act (1833) and Ten Hours Act (1847) limited child and women's labor. *(CED addition)*
+- Workers' political parties also emerged, such as the British Labour Party (founded 1900) and Germany's Social Democratic Party (SPD), which grew into one of Europe's largest socialist parties; see 5.10 for what labor parties demanded. *(CED addition)*
 
 ## 2. Voting Rights and Child Labor
 
 - Reform bills of 1832, 1867, and 1884 lowered property requirements, expanded the male electorate, and gave cities more representation.
 - This led to the vote for all men in 1918; British women won equal suffrage in 1928.
 - 1843: children under 10 banned from coal mines; 1881: schooling mandatory for British children aged 5–10 — permanently redefining children's role in cities.
+- Urban reforms: governments, organizations, and individuals also pushed for urban reforms, such as police and fire departments and public health acts for sewers, clean water, and building standards (see 5.9). *(CED addition)*
 
 ```mermaid
 timeline
@@ -165,4 +167,4 @@ timeline
 - Civil service: China abolished the examination system in 1905 (no year in the text). The written exams date to the Sui dynasty (about 605), so "2,500 years" fits the Confucian bureaucratic tradition, not the exams themselves.
 - Abdulhamid II suspended the 1876 constitution in 1878; the textbook does not mention this.
 - Japan's army dominance "by the 1920s": most references place it in the 1930s.
-- Bismarck's social insurance moved to 5.10, where the textbook covers it; the British Labour Party (1900) was removed.
+- Bismarck's social insurance moved to 5.10, where the textbook covers it; the British Labour Party (1900) was removed because the textbook's 5.8 does not mention it, and it now appears in §1 only as a (CED addition).

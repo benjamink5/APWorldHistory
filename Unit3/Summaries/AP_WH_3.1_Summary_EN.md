@@ -39,7 +39,7 @@ flowchart LR
 - **Mehmed II** used giant **cannons** to take **Constantinople in 1453** and renamed it **Istanbul**.
 - After defeating the **Mamluks**, the Ottomans ruled Syria and Egypt, and Istanbul became the center of the Islamic world.
 - **Suleiman I** (r. 1520–1566) ruled at the empire's **peak**. He conquered Hungary (1526) but **failed to take Vienna** (1529).
-- Later decline: defeat at **Lepanto** (1571), weak sultans, and a second failed siege of **Vienna in 1683**, the turning point.
+- Later decline: defeat at **Lepanto** (1571), though the Ottomans rebuilt their fleet within about a year; weak sultans; and a second failed siege of **Vienna in 1683**, the turning point.
 
 ### 3. The Safavids and the Sunni–Shi'a Rivalry (LO-A)
 
@@ -48,6 +48,7 @@ flowchart LR
 - The Ottomans defeated them at the **Battle of Chaldiran** in **1514** and placed an embargo on Safavid **silk** trade.
 - **Shah Abbas I** (r. 1588–1629) was the strongest shah. He trained Christian boys as soldiers and bought **European weapons**.
 - A big weakness: the Safavids had **no navy**.
+- Other state rivalries: the Safavids and Mughals fought over the border city of **Kandahar**, and Morocco's gunpowder army defeated **Songhai** at Tondibi in 1591.
 
 ### 4. Mughal India (LO-A)
 

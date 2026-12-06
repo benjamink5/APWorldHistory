@@ -44,7 +44,10 @@
 - Haiti was France's rich sugar and coffee colony on the western third of the island of Hispaniola.
 - Enslaved Africans began the revolt, joined by Maroons (people who had already escaped slavery).
 - Inspired by the American and French revolutions, formerly enslaved Toussaint L'Ouverture joined in 1791 and led a general rebellion; well-read in the Enlightenment and a skilled general, he played France, Spain, and Britain against one another.
-- 1801 constitution: equality and citizenship for all residents; Toussaint named himself governor for life; land reform divided plantations among formerly enslaved and free black people.
+- 1801 constitution: equality and citizenship for all residents; Toussaint named himself governor for life; to keep the export economy running he kept the plantation system, so formerly enslaved people had to keep working on plantations, now for wages or a share of the crop, and could not leave freely.
+
+> ⚠️ The textbook says Haiti next enacted land reform that divided plantations among formerly enslaved and free black people. Many accounts say Toussaint kept the plantation system, and large-scale land distribution came later, after independence (for example under Pétion). Check how your teacher presents this.
+
 - The French betrayed and imprisoned him; he died in France in 1803, but he had secured the abolition of slavery in Haiti.
 - 1804: Jean-Jacques Dessalines declared permanent independence — the first independent country in Latin America, the first black-led country in the Western Hemisphere, and the only country made permanently independent by a slave uprising.
 

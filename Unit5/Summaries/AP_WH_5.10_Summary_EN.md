@@ -34,6 +34,7 @@ flowchart LR
 - **Continuity:** Western Europe and the U.S. kept **dominating** the world economy, while manufacturing in the Middle East and Asia declined.
 - **Continuity:** the **same regions** supplied raw materials. Latin America and Africa sent minerals and metals; Egypt, South Asia, and the Caribbean sent cotton; Southeast Asia sent spices, rubber, tin, and timber.
 - **Change:** **steamships, railroads, and the telegraph** reached untapped inland areas and made moving goods and people cheaper, so global trade grew.
+- **Change:** cheaper steamship and rail travel and new factory jobs let many people **migrate**, to industrial cities and across oceans (see Unit 6).
 
 ### 3. Society: New Classes, Old Limits
 - A new **working class** had low wages, long hours, and poor housing. Workers formed **unions** that used strikes and **collective bargaining** (one group bargaining for all workers).
@@ -43,6 +44,7 @@ flowchart LR
 ### 4. Politics: Old Ideas, New Voters
 - **Continuity:** like Enlightenment thinkers, people demanded **natural rights**, sometimes based on **nationalism**.
 - **Change:** movements now served the growing middle and working classes. In the **Revolutions of 1848**, Paris wanted press freedom, Berlin a parliament, and Hungarian cities freedom from Austria.
+- **Change:** revolutions and nationalism created **new nation-states**, such as Haiti, the new countries of Latin America, Italy, and Germany (see 5.2).
 - The vote spread to city dwellers, people without land, and finally workers, but **only to men**. Women in Western industrial countries did not win the vote until the 1900s.
 - Bismarck's Germany created **social insurance**, such as accident insurance and old-age pensions, to head off socialist demands. **Labor parties** pushed for minimum wages and shorter workdays.
 

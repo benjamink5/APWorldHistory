@@ -19,6 +19,8 @@ The development of European maritime empires catalyzed the **Commercial Revoluti
    - Demographic population growth in Europe following agricultural improvements.
    - Inflation fueled by population pressure and the massive influx of American silver, termed the **Price Revolution** (16th–early 17th century).
 2. **Joint-Stock Companies and Modern Finance**:
+   - **Mercantilism**: An economic policy in which rulers built state power by seeking a favorable balance of trade (exporting more than they imported and piling up gold and silver) and by using colonies as sources of raw materials and as markets for the home country's manufactured goods. Mercantilist policies and practices were used by European rulers to expand and control their economies and claim overseas territories. (CED addition)
+   - Joint-stock companies, influenced by these mercantilist principles, were used by rulers and merchants to finance exploration and by rulers to compete against one another in global trade. (CED addition)
    - **Joint-Stock Companies**: Precursors to modern corporations; investors pooled capital by purchasing shares, sharing both commercial profits and the risks of overseas voyages.
    - **Limited Liability**: Crucial legal principle stating that an investor was only liable for the amount of money they personally invested, shielding personal estates from corporate debt and encouraging middle-class investment.
    - Notable Companies: The **British East India Company (EIC, 1600)** and the **Dutch East India Company (Vereenigde Oostindische Compagnie - VOC, 1602)**. In contrast, Iberian monarchies (Spain and Portugal) maintained royal state-financed investments.
@@ -35,16 +37,21 @@ The development of European maritime empires catalyzed the **Commercial Revoluti
    - **Third Leg (Americas to Europe)**: Ships loaded raw plantation commodities produced by enslaved labor—primarily **sugar**, tobacco, rum, and molasses—for European consumer markets.
 2. **Economic Significance of Sugar and Silver**:
    - Sugar eclipsed silver as the most profitable commodity in the Atlantic world by the 18th century, financing burgeoning commercial fortunes in Britain, France, and the Netherlands.
+3. **Mixing of Cultures and Peoples**:
+   - The Atlantic trading system involved the movement of labor, including enslaved persons, and the mixing of African, American, and European cultures and peoples, with all parties contributing to this cultural synthesis, for example in foods, music, and religion. (CED addition)
 
 ### C. Global Trade Rivalries and Silver Circuits
 1. **The Global Flow of American Silver**:
    - Silver mined at Potosí and Zacatecas was minted into **pieces of eight** and shipped across the Atlantic to Europe and across the Pacific via Manila Galleons to Asia.
    - China's shift to a silver-based tax system (**Single Whip Law**) made the Middle Kingdom the ultimate "sink" for world silver, where American bullion was exchanged for Chinese silk, tea, and porcelain.
+   - Regional markets continued to flourish in Afro-Eurasia by using established commercial practices and new transoceanic and regional shipping services developed by European merchants. (CED addition)
 2. **Trade Monopolies**:
    - European crowns granted exclusive royal monopolies to state entities or chartered companies (e.g., the Spanish crown established a strict monopoly over tobacco produced in its American colonies, generating one-third of total state revenue).
 3. **Armed Commercial Conflicts**:
    - **Battle of Diu (1509)**: Portuguese naval victory over allied Muslim/Venetian fleets for Indian Ocean supremacy.
    - **Moroccan-Songhai Conflict (1590–1591)**: In need of revenue after defeating the Portuguese, the Sultan of Morocco sent an army armed with firearms and cannons across the Sahara. At the **Battle of Tondibi (1591)**, Moroccan forces crushed the numerically superior Songhai Empire, shattering West Africa's greatest land empire.
+4. **Intensified Peasant and Artisan Labor**:
+   - Peasant and artisan labor continued and intensified in many regions as the demand for food and consumer goods increased: for example, wool and linen in Western Europe, cotton in India, and silk in China. (CED addition)
 
 ### D. Effects of the Atlantic Slave Trade on Africa
 1. **Demographic and Gender Imbalance**:
@@ -62,6 +69,9 @@ The development of European maritime empires catalyzed the **Commercial Revoluti
    - **Audiencias**: Royal appellate courts staffed by Spanish magistrates established to check the independent power of viceroys and provide a legal venue for colonists.
 2. **Destruction of Indigenous Knowledge**:
    - Spanish conquistadores and Catholic friars (e.g., Diego de Landa in Yucatán) systematically burned indigenous Mesoamerican codices (books) and eradicated native religious shrines, viewing them as demonic, causing an irreplaceable loss of pre-Columbian historical and scientific records.
+3. **Spread of Religions and Syncretism**:
+   - Increased interactions between the hemispheres expanded the reach of existing religions, such as Christianity in the Americas, and contributed to religious conflicts and the development of syncretic belief systems and practices. (CED addition)
+   - Examples: **Vodou** (Vodun) in Haiti and **Santería** in Cuba blended West African religions with the veneration of Catholic saints; in Mexico, devotion to the **Virgin of Guadalupe** joined Catholic veneration of Mary with indigenous traditions. (CED addition)
 
 ---
 
