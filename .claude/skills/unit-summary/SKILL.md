@@ -18,7 +18,7 @@ For each topic in the unit's CED file, it shows:
 - the EN notes' line count
 - existing summaries and their line counts
 - whether the topic PDFs exist (they may have been deleted once combined)
-- `notes` in the last column if the notes changed after the summary was written. Check that change with `git log -p` on the notes before rewriting: if it fixed something the summary had already left out, the summary is still fine.
+- `notes` in the last column if the notes changed after the summary was written. Check that change with `git log -p` on the notes before rewriting: if it fixed something the summary had already left out, the summary is still fine. Record that with `status.py --ack <X.Y> [...]`, so the flag stays off until the notes or the summary change again.
 
 Then it says whether the combined unit PDFs match the current summaries, suggests an agent grouping for the topics that still need writing, and names the next step. Start from there. Don't rewrite a summary that is current unless the user asks.
 
@@ -81,13 +81,13 @@ grep -n '^\*\*Focus Question' Unit<N>/Summaries/*.md     # the layout has no suc
 ## 5. PDFs
 
 ```bash
-python3 -I .claude/skills/unit-summary/scripts/combine_pdfs.py <N>                       # add --remove-topic-pdfs to keep only the unit PDFs
+python3 -I .claude/skills/unit-summary/scripts/combine_pdfs.py <N> --remove-topic-pdfs
 ```
 
 - **One command for the PDFs.** It makes each topic PDF with md-to-pdf (`Output/Unit<N>/Summaries/AP_WH_<X.Y>_Summary_{EN,KR}.pdf`) when the PDF is missing or the summary's content changed since the last combine. Then it joins them in topic order (5.10 after 5.9) into `AP_WH_Unit<N>_Summary_{EN,KR}.pdf`, with one bookmark per topic, and prints where each topic starts.
 - **The manifest.** It records a content hash of every summary in `Output/Unit<N>/Summaries/.summary_manifest.json`. That is how status.py knows the unit PDF is current. File times can't be trusted here, because branch switches and stashes reset them.
 - **Errors.** Any Mermaid block that fails to parse is printed. Fix the summary and rerun.
-- **Topic PDFs.** For Units 1–2, the user kept only the combined PDFs and deleted the topic PDFs. Ask once whether they want `--remove-topic-pdfs`. The topic PDFs are rebuilt automatically whenever a recombine needs them.
+- **Topic PDFs.** The user keeps only the combined PDFs (Units 1–5 are that way), so `--remove-topic-pdfs` is the default. Drop it only if the user asks for single-topic PDFs. The topic PDFs are rebuilt automatically whenever a recombine needs them.
 - **Compile message.** The first run compiles a small Swift merger into `~/Library/Caches/unit-summary/`. A `sandbox-exec: … Operation not permitted` line during that compile is harmless if the ✓ lines follow.
 
 Look at one or two pages before reporting, especially a Korean page with a diagram. The md-to-pdf skill shows how to render a page to PNG.

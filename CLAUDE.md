@@ -107,6 +107,14 @@ Don't count Korean strings with `sort | uniq -c`. Under the macOS UTF-8 locale, 
 - **Never commit to `main` directly.** For every set of changes, start from an up-to-date `main` (`git switch main && git pull`), create a feature branch with a short descriptive name, commit there, and push with `git push -u origin <branch>`. The user opens and merges the PRs on GitHub.
 - Run `git branch --show-current` before committing. PRs get merged on GitHub between sessions, so the branch you expect may no longer be checked out.
 - Commit and push when the user asks. Say which branch the commit landed on.
+- **After every push, write the PR description to `Output/pr-description.md`.** It covers the branch's whole diff against `main`, not just the last commit. Overwrite the previous file. `gh` isn't installed, so the user pastes it into GitHub. Write it in English, like the commit messages, with these sections:
+  - a title line
+  - why the change was made
+  - what changed, grouped by file or topic
+  - anything deliberately left out
+  - the checks that were actually run, with their results
+
+  Re-read the diff (`git diff main --stat`, plus the changed files) before claiming anything, and don't list a check you didn't run.
 - Never force-push or rewrite pushed history. To undo a pushed commit, add a revert commit.
 
 ## Known open issues
