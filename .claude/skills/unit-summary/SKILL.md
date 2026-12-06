@@ -18,7 +18,7 @@ For each topic in the unit's CED file, it shows:
 - the EN notes' line count
 - existing summaries and their line counts
 - whether the topic PDFs exist (they may have been deleted once combined)
-- `notes` in the last column if the notes changed after the summary was written. Check that change with `git log -p` on the notes before rewriting: if it fixed something the summary had already left out, the summary is still fine.
+- `notes` in the last column if the notes changed after the summary was written. Check that change with `git log -p` on the notes before rewriting: if it fixed something the summary had already left out, the summary is still fine. Record that with `status.py --ack <X.Y> [...]`, so the flag stays off until the notes or the summary change again.
 
 Then it says whether the combined unit PDFs match the current summaries, suggests an agent grouping for the topics that still need writing, and names the next step. Start from there. Don't rewrite a summary that is current unless the user asks.
 

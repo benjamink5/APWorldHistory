@@ -2,6 +2,13 @@
 """Show where a unit's topic summaries stand, and how to split the work among agents.
 
 usage: python3 -I .claude/skills/unit-summary/scripts/status.py 3 [4 ...]
+       python3 -I .claude/skills/unit-summary/scripts/status.py --ack 5.1 [5.2 ...]
+
+--ack records that you checked a topic whose notes changed after its summary, and the
+summary needs no rewrite (e.g. the notes fixed an error the summary had already left out).
+It stores a hash of the current EN+KR notes and summaries in
+Output/Unit<N>/Summaries/.summary_manifest.json ("checked"). The "notes" flag stays off
+until either the notes or the summary changes again.
 
 Reads only. For each topic in the unit's CED file it reports:
   notes      the notes' format: textbook (standard, textbook incorporated), ced (standard,
@@ -89,6 +96,37 @@ def group(todo):
     return groups
 
 
+def manifest(unit):
+    return os.path.join(REPO, f"Output/Unit{unit}/Summaries/.summary_manifest.json")
+
+
+def pair_hash(tid):
+    unit = tid.split(".")[0]
+    files = [os.path.join(REPO, f"Unit{unit}/{d}/AP_WH_{tid}_{k}_{l}.md")
+             for d, k in (("Notes", "Notes"), ("Summaries", "Summary")) for l in ("EN", "KR")]
+    h = hashlib.sha256()
+    for f in files:
+        h.update(open(f, "rb").read() if os.path.exists(f) else b"-")
+    return h.hexdigest()
+
+
+def load(unit):
+    try:
+        return json.load(open(manifest(unit), encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def ack(tids):
+    for tid in tids:
+        unit = tid.split(".")[0]
+        m = load(unit)
+        m.setdefault("checked", {})[tid] = pair_hash(tid)
+        os.makedirs(os.path.dirname(manifest(unit)), exist_ok=True)
+        json.dump(m, open(manifest(unit), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        print(f"{tid}: marked as checked (notes and summary as they are now)")
+
+
 def report(unit):
     tl = topics(unit)
     print(f"\n=== Unit {unit} ===")
@@ -110,7 +148,8 @@ def report(unit):
         newer = ""
         if have and fmt != "—":
             nkr = nen.replace("_EN.md", "_KR.md")
-            if max(changed_at(nen), changed_at(nkr)) > min(changed_at(s["EN"]), changed_at(s["KR"])):
+            if max(changed_at(nen), changed_at(nkr)) > min(changed_at(s["EN"]), changed_at(s["KR"])) \
+                    and load(unit).get("checked", {}).get(tid) != pair_hash(tid):
                 newer = "notes"
                 renote.add(tid)
         print(f"  {tid:<6} {fmt:<9} {n:>5}  {summ:<14} {pdf:<10} {newer}")
@@ -147,7 +186,7 @@ def report(unit):
         print(f"  to write or check: {len(todo)} topic(s) → {len(g)} agent(s): " + "  ".join("+".join(x) for x in g))
         if any(t[0] in renote for t in todo):
             print("  'notes' = the notes changed after the summary. Check that change first (git log -p); "
-                  "if the summary already avoids it, no rewrite is needed.")
+                  "if the summary already avoids it, run status.py --ack <topic> instead of rewriting.")
         print("  next: spawn the agents (SKILL.md step 2)")
     elif pdf_next:
         print("  next: PDFs (SKILL.md step 5: combine_pdfs.py makes any missing topic PDFs itself)")
@@ -160,5 +199,8 @@ def report(unit):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
+    if sys.argv[1] == "--ack":
+        ack(sys.argv[2:])
+        sys.exit(0)
     for a in sys.argv[1:]:
         report(int(a))
