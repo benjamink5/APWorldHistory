@@ -31,7 +31,7 @@ What its notes mean:
 
 ## 2. Write the summaries (agents, in parallel)
 
-Tell the user the plan in one line, for example "Unit 6: 8 topics, 8 agents". For more than about 15 agents, ask before starting. Then spawn every agent in one message.
+Tell the user the plan in one line, for example "Unit 6: 8 topics, 8 agents". For more than about 15 agents, ask before starting. Then spawn every agent in one message, with `subagent_type: topic-writer`, and record their IDs on `_workspace/tasks.md` (`apwh-orchestrator`).
 
 Grouping, as status.py suggests:
 - **Full notes** (about 250+ lines each): one topic per agent. The agent reads about 1,000 lines of EN+KR notes per topic.

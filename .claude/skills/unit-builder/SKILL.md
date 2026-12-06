@@ -28,7 +28,7 @@ Before any writing:
    - **Unit lines:** `python3 -I .claude/skills/unit-builder/scripts/ced_topic.py --unit-line <N>` prints the EN and KR lines.
    - **Topic content:** paste the output of `python3 -I .claude/skills/unit-builder/scripts/ced_topic.py <X.Y>`. It is copied verbatim from the CED file. Agents must not invent or paraphrase CED wording, so don't retype it. Keep the template's "KR wording" line, so the KR tables reuse the CED KR translation. Then add a short "Content to cover" list: the key states, people, dates, and comparisons an AP teacher would expect, and every illustrative example. Where the CED lists no examples, the script says so; keep that line so the agent doesn't present its own choices as CED examples.
    - Review topics (the unit's last topic, with no HDs but "Review: Unit N Key Concepts") still get notes, built around comparing or connecting the unit's other topics.
-3. Spawn all topic agents in one message, so they run in parallel.
+3. Spawn all topic agents in one message, so they run in parallel, with `subagent_type: topic-writer` (`.claude/agents/topic-writer.md`). It carries the source and parity rules, so the brief doesn't need to repeat them. Record each agent ID on the `apwh-orchestrator` task board (`_workspace/tasks.md`); you need the ID for the stage-2 flashcard follow-up.
 4. When they finish, run `check-materials` (`python3 -I .claude/skills/check-materials/scripts/check.py --unit <N> --render`) and fix what it reports. Then show the user the topic list with card counts and anything flagged "⚠️ Needs verification".
 
 ## Stage 2: textbook integration (one agent per topic)
@@ -64,7 +64,7 @@ Follow `tools/briefs/4_mcq_design_and_review.md` step by step. The main session 
    ```
    This applies the brief's rules: balanced letters, no run over 2, no repeated 4-letter window, no ABAB, no repeat within a set. `--check <TARGET>` verifies an existing sequence.
 4. Generate with `python3 -I tools/mcq/gen.py tools/mcq/unit<N> Unit<N>/Tests` and read its report. Keep "correct option is the longest" near a quarter of the questions.
-5. **Blind review:** send the brief's reviewer prompt to a fresh agent that never sees the key. Any disagreement, or any "two answers are defensible" flag, means that question gets rewritten. Then do the brief's final cross-check of the generated files.
+5. **Blind review:** send the brief's reviewer prompt to a fresh `mcq-blind-reviewer` agent. Its hook blocks every answer-key and explanation file, so it never sees the key. Any disagreement, or any "two answers are defensible" flag, means that question gets rewritten. Then do the brief's final cross-check of the generated files.
 
 ## Stage 5: finish
 

@@ -117,6 +117,17 @@ Don't count Korean strings with `sort | uniq -c`. Under the macOS UTF-8 locale, 
   Re-read the diff (`git diff main --stat`, plus the changed files) before claiming anything, and don't list a check you didn't run.
 - Never force-push or rewrite pushed history. To undo a pushed commit, add a revert commit.
 
+## Harness: AP World History study materials
+
+**Goal:** build, review and fix the bilingual unit materials with separate writer, checker and fixer roles, and keep the leader's checks, Git and PR steps the same every time.
+
+**Trigger:** for any request that spawns agents or touches several topics or file families (new unit or stage, summaries, fact review, fix lists, MCQ review, and follow-ups like "이어서" or "남은 오류도"), use the `apwh-orchestrator` skill. Answer single questions and one-file edits directly.
+
+**Change log:**
+| Date | Change | Target | Why |
+| --- | --- | --- | --- |
+| 2026-12-05 | Initial build: 4 agents (topic-writer, fact-checker, materials-fixer, mcq-blind-reviewer), 2 hooks, briefs 7–8, orchestrator | .claude/agents, .claude/hooks, .claude/skills/apwh-orchestrator, tools/briefs | Turn the Unit 1–5 summary and fix-pass experience into roles; fact review had no owner, and a fix silently overwrote the textbook once |
+
 ## Known open issues
 
 - The textbook contradicts itself on Srivijaya and Majapahit. The 1.3 reading (which agrees with scholarship) calls Srivijaya Buddhist and Majapahit Hindu; the 2.5 reading says the reverse. The 2.5 notes follow the 2.5 reading.
